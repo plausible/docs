@@ -26,11 +26,11 @@ To improve your account security, you can require all your team members to enabl
 
 * First, set up a team if you haven’t already. Here’s [how to create one](users-roles.md).
 * In the top-right menu, click your account name, select the team you want to manage, then open **Team settings**.
-* In the **General** section of **Team settings**, you’ll find the **Force Two-Factor Authentication (2FA)** option.
+* In the **General** section of **Team settings**, you’ll find the **Enforce Two-Factor Authentication (2FA)** option.
 * Click **Enforce 2FA** to make it mandatory for all team members.
 <div class="browser"><img alt="Enforce 2FA" src={useBaseUrl('img/enforce-2fa.png')} /></div>
-* Confirm by clicking OK. All members, including you, will need to set up 2FA before they can access the team sites.
-* To remove the requirement later, click **Stop Forcing 2FA**.
+* Confirm by clicking **Enforce 2FA** again. All members, including you, will need to set up 2FA before they can access the team sites.
+* To remove the requirement later, click **Stop enforcing 2FA** and confirm with your password.
 
 Team members who don't have 2FA yet get an email asking them to set it up. The next time they open the team's sites, they're taken to the 2FA setup and can't skip it. They keep access to their account and to any other teams they belong to.
 
@@ -40,7 +40,7 @@ Have you lost your recovery codes? You can generate new codes at any time. You c
 
 * In your Plausible account settings **Security** section, find “**Two-Factor Authentication (2FA)**” and click the “**Generate new**” link.
 <div class="browser"><img alt="Generate new 2FA recovery codes" src={useBaseUrl('img/generate-new-recovery-codes-2FA.png')} /></div>
-* Confirm your account password and click the “**Generate New Codes**” button.
+* Confirm your account password and click the “**Generate new codes**” button.
 * Store your new recovery codes somewhere safe and click the “**Finish**” button to complete the process. 
 
 Note that when you generate new recovery codes, your old recovery codes will become invalid.

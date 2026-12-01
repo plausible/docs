@@ -5,7 +5,7 @@ description: "How to delete a site and all its stats from your Plausible account
 
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
-Within the **Danger zone** section of [your website settings](website-settings.md) you can delete your site from Plausible Analytics. This also removes all the stats you've collected until that point. Click on the big red **Delete** button to delete your site and your stats from Plausible Analytics.
+Within the **Danger zone** section of [your website settings](website-settings.md) you can delete your site from Plausible Analytics. This also removes all the stats you've collected until that point. Under **Delete site**, click on the big red **Delete [your domain]** button to delete your site and your stats from Plausible Analytics.
 
 <div class="browser">
 <img alt="Delete your site data and your stats" src={useBaseUrl('img/reset-website-data-plausible-analytics.png')} />

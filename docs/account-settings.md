@@ -13,10 +13,11 @@ To open your account settings, click your account name in the top-right menu and
 ## What's in account settings
 
 **Preferences**
+- Your name: change the name shown on your account
 - [Dashboard appearance](dashboard-appearance.md): choose light, dark or system theme
-- [Change your email address](change-email.md): update the address you use to log in
 
 **Security**
+- [Change your email address](change-email.md): update the address you use to log in
 - [Two-factor authentication](2fa.md): add a second login step using an authenticator app
 - [Login management](login-management.md): view and remotely end active sessions
 - [Reset password](reset-password.md): change your account password

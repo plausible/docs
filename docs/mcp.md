@@ -38,9 +38,9 @@ Jump to the setup steps for [Claude](#connect-in-claude), [ChatGPT](#connect-in-
 Start the setup on the web or in Claude Desktop.
 
 1. Go to **Customize → Connectors**.
-2. Click **+**, then **Add custom connector**.
-3. Enter the server URL `https://plausible.io/mcp`, then click **Connect**.
-4. Sign in to Plausible, select the team you want to use and approve access.
+2. Click **+ Add**, then **Add custom connector**.
+3. Name the connector **Plausible**, enter the server URL `https://plausible.io/mcp` and click **Continue**. Keep the authentication settings Claude detects and click **Continue** again.
+4. Click **Add**, then sign in to Plausible, select the team you want to use and approve access.
 
 The Free plan allows one custom connector. On Team and Enterprise plans, an owner needs to add the connector first, then members can connect their own accounts. See [Claude's connector guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) for current availability and setup options.
 
@@ -50,8 +50,9 @@ The Free plan allows one custom connector. On Team and Enterprise plans, an owne
 
 1. On the ChatGPT website, go to **Plugins**.
 2. Click **+**, then **Add custom MCP server**.
-3. Name the connection **Plausible** and enter `https://plausible.io/mcp` as the server URL.
-4. Complete the sign-in to Plausible, select your team and approve access.
+3. Name the connection **Plausible** and enter `https://plausible.io/mcp` as the server URL under **Connection**.
+4. Tick **I understand and want to continue**, then select **Create as a plugin**.
+5. Complete the sign-in to Plausible, select your team and approve access.
 
 Availability depends on your ChatGPT plan and workspace permissions. On Business, admins and owners can create and publish custom connections. On Enterprise and Edu, admins can also authorize selected members to create and test connections; only admins and owners can publish them for the workspace. See [OpenAI's connection guide](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) for current requirements.
 
@@ -129,7 +130,7 @@ Plausible processes and stores visitor data on its European infrastructure. Your
 
 Open [Connected apps](https://plausible.io/settings/connected-apps) in your Plausible account settings to see the apps you have authorized, the team each app is connected to and when it was last used.
 
-To disconnect an app, find the connection and revoke its access. The app will need to be authorized again to reconnect. Revoking access stops future access; it does not remove results already shared with the assistant.
+To disconnect an app, click the **×** next to it and confirm. The app will need to be authorized again to reconnect. Revoked and expired connections are listed under **All**. Revoking access stops future access; it does not remove results already shared with the assistant.
 
 ## Troubleshooting
 

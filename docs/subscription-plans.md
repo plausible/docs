@@ -24,7 +24,7 @@ All plans start at the same pageview tiers. The difference is features and team 
 - **Starter**: one site, solo use, no team or sharing needed
 - **Growth**: multiple sites, or need to invite team members, share dashboards with clients or save site segments and site notes for the whole team
 - **Business**: need funnels, user journeys, revenue tracking, custom properties, a [consolidated view](consolidated-views.md) of several sites, Stats API or Data Studio (build custom dashboards and blend Plausible data with other sources like ad spend or CRM data)
-- **Enterprise**: large scale, SSO, Sites API, managed proxy or raw data exports. [Contact us](https://plausible.io/contact) to discuss
+- **Enterprise**: large scale, SSO, Sites API, managed proxy or raw data exports. See the [enterprise page](https://plausible.io/enterprise-web-analytics) or [contact us](https://plausible.io/contact) to discuss
 
 [AI integration (MCP)](mcp.md) is included on all plans. Starter and Growth include 300 requests per hour and Business includes 600. API requests and MCP tool calls share this team-wide allowance across all keys and connections. See [request limits](mcp.md#request-limits).
 
@@ -53,6 +53,8 @@ Limits that can be increased on Enterprise beyond standard plan tiers:
 - API rate limits
 
 Enterprise plans are not self-serve like Growth or Business. [Contact us](https://plausible.io/contact) with your requirements and we will set up a custom plan tailored to your needs. You do not need to take every Enterprise feature. If you only need higher limits, we can set those up without the rest.
+
+Larger annual plans can be paid by invoice and bank transfer as well as by card. For an overview of Enterprise features and how purchasing works, see our [enterprise page](https://plausible.io/enterprise-web-analytics). For security and privacy reviews, see our [security and compliance documentation](https://plausible.io/compliance). For vendor details, payment information and purchasing documents, see our [procurement page](https://plausible.io/procurement).
 
 Every custom plan is shown as **Enterprise** in the **Subscription** section of your settings, including plans that only raise a limit such as the number of sites or team members. The Enterprise-only features listed above are part of your plan only if they were added to it.
 

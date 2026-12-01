@@ -32,6 +32,8 @@ Your funnel type determines which steps visitors need to complete to count as co
 
 **Strict funnel:** Every step must happen in exact consecutive order with no other actions in between. Use this when you want to measure a tightly defined path and any detour should disqualify the visitor.
 
+In every funnel type, visitors need to complete the steps within 24 hours of the first step. A visitor who adds a product to the cart and buys it two days later doesn't reach the last step of the funnel, although the purchase still counts as a goal conversion.
+
 Each funnel has one defined list of steps. Flexible funnels let visitors skip middle steps, but branching or conditional paths are not supported. If you need to compare two different paths, create two separate funnels.
 
 Funnels also work across your main domain and its subdomains ([see more](subdomain-hostname-filter.md)), and you don't need to worry about visitors briefly leaving your site to complete actions on external services like Stripe's payment page or other third-party gateways. Plausible treats the returning visit as part of the same session, so your funnel will accurately track the complete conversion sequence.
