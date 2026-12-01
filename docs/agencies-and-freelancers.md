@@ -30,6 +30,12 @@ You have three options depending on how much access the client needs:
 | Guest invite | Clients who need their own login to view or manage a specific site. See [Teams and roles](users-roles.md). |
 | [Transfer ownership](transfer-ownership.md) | Clients who should own and control the site and billing going forward. |
 
+## Create client reports
+
+If you build monthly reports in Looker Studio, the [Data Studio connector](looker-studio.md) lets you reuse one template across all client sites.
+
+For a quick client question or a first draft of an update, [connect your AI assistant](mcp.md). You'll need to be a member of the team that owns the site; guest access alone does not support the connection.
+
 ## Manage multiple sites
 
 - [Consolidated views](consolidated-views.md): see traffic across all your client sites in one dashboard
