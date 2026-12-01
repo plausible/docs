@@ -17,8 +17,8 @@ The **Explore** tab lets you map the paths visitors actually take on your site. 
 * Displays the conversion rate for the full journey you are exploring
 * All existing dashboard filters apply, so you can narrow journeys by traffic source, country, device or any other dimension
 
-<div class="browser">
-<img alt="User journeys" src={useBaseUrl('img/user-journeys.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Explore tab showing a 2-step user journey from a homepage visit to the pricing page and on to the register page, with the conversion rate" src={useBaseUrl('img/plausible-user-journeys-explore.webp')} width="1120" height="580" loading="lazy" decoding="async" />
 </div>
 
 ## How to use user journeys

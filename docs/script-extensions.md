@@ -13,8 +13,8 @@ Under **Default tracking**, you can enable or disable automatic tracking for out
 
 There are also additional tracking options that you can set up manually if needed. You can find links to their setup instructions by expanding **Additional tracking**.
 
-<div class="browser">
-  <img alt="Manage default and additional tracking in Plausible site settings" src={useBaseUrl('img/v2/tracking-settings.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible site settings with default tracking toggles for outbound links, file downloads and form submissions and the additional tracking options" src={useBaseUrl('img/plausible-site-settings-tracking.webp')} width="1440" height="1144" loading="lazy" decoding="async" />
 </div>
 
 Here's the list of our optional measurements:

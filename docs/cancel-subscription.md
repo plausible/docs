@@ -35,7 +35,7 @@ You can delete individual sites at any time, before or after canceling, from you
 
 **Resubscribing**
 
-You can resubscribe at any time from the **Subscription** section of your settings. Your dashboards unlock automatically and data collection resumes immediately. If you subscribe again from the same account before your paid period ends, you keep your current plan and its limits.
+You can resubscribe at any time from the **Subscription** section of your settings. On a canceled subscription, the button there reads **Upgrade**. Click it to choose a plan and subscribe again. Your dashboards unlock automatically and data collection resumes immediately. If you subscribe again from the same account before your paid period ends, you keep your current plan and its limits.
 
 If you resubscribe before your data is deleted, your historical stats will still be there. Deleted data cannot be recovered, so if you're coming back, resubscribe or export your data before the deletion date in our email.
 
