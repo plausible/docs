@@ -1,5 +1,4 @@
 import React, { ReactNode, createContext, useEffect, useState } from 'react'
-import BrowserOnly from '@docusaurus/BrowserOnly'
 
 export type SiteContextType = {
   loading: boolean,
@@ -11,14 +10,14 @@ export type SiteContextType = {
 
 export const SiteContext = createContext<SiteContextType>(null)
 
-function NestedProvider({ children }) {
+export function SiteContextProvider({ children }: { children: ReactNode }) {
   const [sites, setSites] = useState({
     loading: true,
     isLoggedIn: false,
     sites: [] as Array<string>
   })
 
-  const [selectedSite, setSelectedSite] = useState(localStorage.getItem("plausible_docs_site"))
+  const [selectedSite, setSelectedSite] = useState<string | null>(null)
 
   function selectSite(siteDomain: string) {
     localStorage.setItem("plausible_docs_site", siteDomain)
@@ -26,6 +25,9 @@ function NestedProvider({ children }) {
   }
 
   useEffect(() => {
+    const savedSite = localStorage.getItem("plausible_docs_site")
+    setSelectedSite(savedSite)
+
     async function loadSites() {
       const response = await fetch("/api/sites")
 
@@ -39,7 +41,7 @@ function NestedProvider({ children }) {
           sites: dataSites
         })
 
-        if (!dataSites.includes(selectedSite)) {
+        if (!dataSites.includes(savedSite)) {
           setSelectedSite(dataSites[0])
         }
       } else {
@@ -57,14 +59,5 @@ function NestedProvider({ children }) {
     <SiteContext.Provider value={{ ...sites, selectedSite, selectSite }}>
       {children}
     </SiteContext.Provider>
-  )
-}
-
-// Ensure that content requiring site data is only rendered in the browser
-export function SiteContextProvider(props: { children: ReactNode }) {
-  return (
-    <BrowserOnly>
-      {() => (<NestedProvider>{props.children}</NestedProvider>)}
-    </BrowserOnly>
   )
 }

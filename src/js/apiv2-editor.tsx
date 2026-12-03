@@ -30,16 +30,16 @@ export function ApiV2Editor({ id, code, onChange, onRunCode }: APIEditorProps) {
   const onCodeChange = useCallback((code: string) => {
     onChange(code)
     setCanReset(true)
-  }, [])
+  }, [onChange])
 
   const resetCode = useCallback(() => {
     onChange(getExampleCode("query", id, selectedSite))
     setCanReset(false)
-  }, [])
+  }, [id, selectedSite, onChange])
 
   const copyCode = useCallback(() => {
     navigator.clipboard.writeText(code)
-  }, [])
+  }, [code])
 
   return (
     <div style={{ position: "relative" }}>

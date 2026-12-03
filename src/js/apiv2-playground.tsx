@@ -1,4 +1,4 @@
-import React, { useState, useCallback, useContext, Fragment } from 'react'
+import React, { useState, useCallback, useContext, useRef, Fragment } from 'react'
 import Admonition from '@theme/Admonition'
 
 import { SiteContext } from './sites'
@@ -8,19 +8,28 @@ import { Icon } from '@iconify/react'
 
 export function ApiV2Playground() {
   const { selectedSite } = useContext(SiteContext)
-
   const [id, setExample] = useState("example-aggregate")
+  const requestId = useRef(0)
   const [code, setCode] = useState(getExampleCode("query", id, selectedSite))
   const [response, setResponse] = useState(null)
 
   const onCodeChange = useCallback((code: string) => {
+    requestId.current += 1
     setCode(code)
     setResponse(null)
   }, [])
 
+  function selectExample(exampleId: string) {
+    setExample(exampleId)
+    onCodeChange(getExampleCode("query", exampleId, selectedSite))
+  }
+
   const runCode = useCallback(async () => {
+    const currentRequest = ++requestId.current
     setResponse(null)
     const [response, data] = await postQuery(code)
+
+    if (currentRequest !== requestId.current) return
 
     setResponse({
       status: response.status,
@@ -35,7 +44,7 @@ export function ApiV2Playground() {
       <div className="playground-run-code">
         <select
           value={id}
-          onChange={(e) => setExample(e.target.value)}
+          onChange={(e) => selectExample(e.target.value)}
           title="Select example query"
         >
           {EXAMPLES.map((example) => (<option key={example.id} value={example.id}>{example.title}</option>))}
@@ -47,6 +56,7 @@ export function ApiV2Playground() {
       </div>
 
       <ApiV2Editor
+        key={id}
         id={id}
         code={code}
         onChange={onCodeChange}

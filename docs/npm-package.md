@@ -16,6 +16,8 @@ If none of these apply to you, [the script tag](plausible-script.md) is simpler.
 
 The package needs a browser to run, so it doesn't work in React Native or other native mobile apps. For those, use the [Events API](events-api.md#tracking-mobile-apps).
 
+For a walkthrough with the files you need to edit, see the [React](react-integration.md), [React Router](react-router-integration.md), [Next.js](nextjs-integration.md), [Astro](astro-integration.md) or [TanStack Start](tanstack-start-integration.md) guide.
+
 ## Install the package
 
 ```bash
