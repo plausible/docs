@@ -277,9 +277,9 @@ List of values to match against. A data point matches filter if _any_ of the cla
 
 ##### modifiers <Optional />
 
-`contains` and `is` filters also support a 4th, modifier argument. For example, to match countries ignoring casing, you can use the following filter:
+`contains` and `is` filters also support a 4th, modifier argument. For example, to match page paths that contain `blog` regardless of case, you can use the following filter:
 
-`["contains", "event:country", ["united", "EST], { "case_sensitive": false }]`. [See full example](#example-filtering-case-insensitive)
+`["contains", "event:page", ["blog"], { "case_sensitive": false }]`. [See full example](#example-filtering-case-insensitive)
 
 #### Logical operations
 
