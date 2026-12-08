@@ -52,7 +52,7 @@ Click on **File Download** goal in the **Goals** tab of your Plausible dashboard
 
 Click on a particular file URL to filter the dashboard by those clicks only and get the full overview of that specific file.
 
-Want to group file downloads by the domain name or any other keyword? In the **Filter** button in the top right of your dashboard, choose **Property**. Then select **url** (this includes all the file download URLs we have recorded) and use the "contains" option. Add whatever domain or keyword you want to group the file downloads by and click on the **Apply Filter** button.
+Want to group file downloads by the domain name or any other keyword? In the **Filter** button in the top right of your dashboard, choose **Property**. Then select **url** (this includes all the file download URLs we have recorded), click the operator in the filter pill and choose "contains". Type whatever domain or keyword you want to group the file downloads by, select it and click **Done**.
 
 ## Which file types are tracked?
 

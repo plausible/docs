@@ -68,13 +68,13 @@ The script looks for blocks when the page loads. Blocks added to the page later,
 
 ## 3. Add the goals and the property
 
-1. In your [site settings](website-settings.md), go to **Goals**, click **+ Add goal**, choose **Custom event** and add `Content: Impression`. Do the same for `Content: Click`.
+1. In your [site settings](website-settings.md), go to **Goals**, click **Add goal**, choose **Custom event** and add `Content: Impression`. Do the same for `Content: Click`.
 2. In the **Custom Properties** section, add `content`.
 
 ## 4. Compare clicks to impressions
 
 1. In the **Goals** section of your dashboard, click **Content: Impression** to filter by it.
-2. Open the **Properties** tab and choose `content`. The **Total** column shows how many impressions each block had.
+2. Open the **Properties** tab and choose `content`. The **Events** column shows how many impressions each block had.
 3. Do the same with **Content: Click** to see how many clicks each block had.
 
 Divide a block's clicks by its impressions to get its click rate. A block with a high click rate but few impressions may do better higher up the page. One with many impressions and few clicks may need a different message.

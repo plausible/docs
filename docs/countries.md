@@ -33,7 +33,7 @@ If you prefer to permanently block traffic from specific countries from being re
 
 * Visit the [site settings area](website-settings.md) for the dashboard in question
 * Choose **Countries** in the **Shields** entry in the left-hand menu
-* Then click on the **Add Country** button to add a new country to your block list
+* Then click on the **Add country** button to add a new country to your block list
 
 Once added to the block list, we will start blocking traffic from that specific country within a few minutes. You can block up to 30 different countries. More details [here](https://plausible.io/docs/excluding#exclude-visits-by-country).
 

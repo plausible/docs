@@ -26,8 +26,8 @@ Outbound link click tracking is essential for many site owners and Plausible hel
 
 By default, **Outbound links** is enabled when adding a new site to your Plausible account. You can enable or disable it by going to the **General** section of your [site settings](website-settings.md). In the **Tracking** area, use the **Outbound links** toggle under **Default tracking**. Your changes take effect automatically without needing to update the snippet on your site.
 
-<div class="browser">
-<img alt="Enable outbound link tracking in Plausible site settings" src={useBaseUrl('img/v2/enable-outbound-link-tracking.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible site settings with Outbound links switched on under Default tracking" src={useBaseUrl('img/plausible-outbound-links-setting.webp')} width="1144" height="727" loading="lazy" decoding="async" />
 </div>
 
 After you enable outbound link click tracking, we will automatically add a new goal called `Outbound Link: Click` to your site.
@@ -50,7 +50,7 @@ Click on **Outbound Link: Click** goal in the **Goals** tab of your Plausible da
 
 Click on a particular external URL to filter the dashboard by those clicks only and get the full overview of that specific URL.
 
-Want to group external link clicks by the domain name or any other keyword? In the **Filter** button in the top right of your dashboard, choose **Property**. Then select **url** (this includes all the external link click URLs we have recorded) and use the "contains" option. Add whatever domain or keyword you want to group the external link clicks by and click the **Done** button.
+Want to group external link clicks by the domain name or any other keyword? In the **Filter** button in the top right of your dashboard, choose **Property**. Then select **url** (this includes all the external link click URLs we have recorded), click the operator in the filter pill and choose "contains". Type whatever domain or keyword you want to group the external link clicks by, select it and click **Done**.
 
 :::tip Are you using cloaked affiliate links on your site?
 Here's how to automatically [track clicks on cloaked affiliate links](custom-automatic-link-tracking.md)

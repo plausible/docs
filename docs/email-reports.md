@@ -10,8 +10,8 @@ Keep up with your website without opening another dashboard. Plausible can send 
 
 To enable reports, open your website settings and go to **Email reports**. Choose weekly reports, monthly reports or both.
 
-<div class="browser">
-<img alt="Set reports to be sent via email" src={useBaseUrl('img/email-reports.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Email reports settings with weekly and monthly reports switched on and a recipient for each" src={useBaseUrl('img/plausible-email-reports-settings.webp')} width="1144" height="819" loading="lazy" decoding="async" />
 </div>
 
 ## Set email reports to be sent to multiple recipients

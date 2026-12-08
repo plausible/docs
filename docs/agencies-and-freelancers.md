@@ -32,7 +32,7 @@ You have three options depending on how much access the client needs:
 
 ## Create client reports
 
-If you build monthly reports in Looker Studio, the [Data Studio connector](looker-studio.md) lets you reuse one template across all client sites.
+If you build monthly reports in Google Data Studio, the [Data Studio connector](looker-studio.md) lets you reuse one template across all client sites.
 
 For a quick client question or a first draft of an update, [connect your AI assistant](mcp.md). You'll need to be a member of the team that owns the site; guest access alone does not support the connection.
 

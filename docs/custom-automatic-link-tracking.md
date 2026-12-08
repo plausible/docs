@@ -79,9 +79,9 @@ You'll have to configure the goal for the click numbers to show up in your Plaus
 <img alt="Add your first goal" src={useBaseUrl('img/goal-conversions.png')} />
 </div>
 
-Click on the **+ Add goal** button to go to the goal creation form.
+Click the **Add goal** button and choose **Custom event**.
 
-Select `Custom event` as the goal trigger and enter this exact name: `Cloaked Link: Click`.
+Enter this exact name: `Cloaked Link: Click`.
 
 Next, click on the **Add goal** button and you'll be taken back to the Goals page. When you navigate back to your Plausible Analytics dashboard, you should see the number of visitors who have completed your new custom event. Goals are listed at the bottom of your dashboard. Note that at least one click is required for this to show in your dashboard.
 

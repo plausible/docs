@@ -55,7 +55,7 @@ To [transfer site ownership](transfer-ownership.md) to another account, or to [c
 
 If you'd like to make several imports into the same Plausible dashboard, please go through the process above again and choose different CSV files to import. You can import a maximum of 5 different properties into one Plausible dashboard. You can import using both of our import methods (CSV files and Google Analytics import) into the same Plausible dashboard.
 
-In the **Import data** panel of the **Imports & exports** section, you can see the overview of all your existing imports to that specific Plausible dashboard. For each import, we list the ID, the number of pageviews imported and the time range that the import covers.
+In the **Import data** panel of the **Imports & exports** section, you can see the overview of all your existing imports to that specific Plausible dashboard. For each import, we list its source, the time range it covers and the number of pageviews imported.
 
 ## How much data is imported?
 

@@ -24,7 +24,7 @@ Define a sequence of steps and measure how many visitors complete each one. Use 
 
 ## How funnel conversions are counted
 
-Your funnel type determines which steps visitors need to complete to count as converted
+Your funnel type determines which steps visitors need to complete to count as converted.
 
 **Sequential funnel (default):** Visitors must complete all the steps in order, but they can visit other pages or trigger other events in between.
 
@@ -32,7 +32,7 @@ Your funnel type determines which steps visitors need to complete to count as co
 
 **Strict funnel:** Every step must happen in exact consecutive order with no other actions in between. Use this when you want to measure a tightly defined path and any detour should disqualify the visitor.
 
-In every funnel type, visitors need to complete the steps within 24 hours of the first step. A visitor who adds a product to the cart and buys it two days later doesn't reach the last step of the funnel, although the purchase still counts as a goal conversion.
+In every funnel type, visitors need to complete the steps within 24 hours of the first step and on the same day, since a visitor who comes back on a later day is counted as a new visitor. A visitor who adds a product to the cart and buys it the next day doesn't reach the last step of the funnel, although the purchase still counts as a goal conversion.
 
 Each funnel has one defined list of steps. Flexible funnels let visitors skip middle steps, but branching or conditional paths are not supported. If you need to compare two different paths, create two separate funnels.
 
@@ -94,7 +94,7 @@ This shows you how many visitors who viewed pricing actually made it to the dash
 
 **Ecommerce checkout**
 
-1. Product page (use a wildcard like `/products/*`)
+1. Product page (a [pageview goal](pageview-goals.md) with a wildcard like `/products/*`)
 2. Cart (`/cart`)
 3. Checkout (`/checkout`)
 4. Order confirmation (`/checkout/order-confirmed`)
@@ -103,7 +103,7 @@ Choose **Flexible** if visitors might skip the cart and go directly to checkout.
 
 **Content to email signup**
 
-1. Blog post (use `/blog/*` to cover all posts)
+1. Blog post (a pageview goal for `/blog/*` covers all posts)
 2. Email signup page (`/newsletter`)
 3. Thank you page (`/newsletter/confirmed`)
 

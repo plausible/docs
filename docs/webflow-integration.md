@@ -43,7 +43,7 @@ Select your form and open its **Settings** panel. Set the post-submit redirect t
 
 To configure a goal, go to [your website's settings](website-settings.md) in your Plausible account and visit the **Goals** section. You should see an empty list with a prompt to add a goal.
 
-Click on the **+ Add goal** button to go to the goal creation form. Select `Pageview` as the goal trigger and enter the page path that you want to track ( i.e. **/thank-you**).
+Click the **Add goal** button and choose **Pageview**. Enter the page path that you want to track ( i.e. **/thank-you**).
 
 [Here's more information](https://plausible.io/docs/pageview-goals) about creating pageview goals in your Plausible account.
 
@@ -97,7 +97,7 @@ When you send custom events to Plausible, they won't show up in your dashboard a
 
 To configure a goal, go to [your website's settings](website-settings.md) in your Plausible account and visit the **Goals** section.
 
-Click on the **+ Add goal** button to go to the goal creation form. Select `Custom event` as the goal trigger and enter the name of the custom event you are triggering. The name must be an exact match to the one you added to your site for the conversions to show up in your dashboard.
+Click the **Add goal** button and choose **Custom event**. Enter the name of the custom event you are triggering. The name must be an exact match to the one you added to your site for the conversions to show up in your dashboard.
 
 So in our example where we added a goal name `plausible-event-name=Button+Click` to the Webflow site, the goal to add in the Plausible account is `Button Click` (plus is replaced by a space).
 

@@ -24,7 +24,7 @@ Click on your site name in the top left side of your Plausible Analytics dashboa
 
 ## From the Sites page
 
-Hover over your website name and click on the **Settings** icon on the right hand side of your domain name in your [Sites page](https://plausible.io/sites) to enter your website settings section.
+Hover over your website on your [Sites page](https://plausible.io/sites) and click the **Site settings** icon (the gear) on its card to enter your website settings section.
 
 <div class="browser screenshot-padded" style={{maxWidth: '420px'}}>
 <img alt="Plausible site card on the Sites page with the Settings icon" src={useBaseUrl('img/plausible-sites-card-settings.webp')} width="384" height="232" loading="lazy" decoding="async" />

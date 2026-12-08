@@ -9,14 +9,14 @@ Log in to your Plausible account. In the top right menu, click your account name
 
 Go to the **Subscription** section and click the **Change plan** button.
 
-<div class="browser">
-    <img alt="Change Plausible Plan" src={useBaseUrl('img/v2/account-settings-change-plan.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Subscription settings with the Change plan button" src={useBaseUrl('img/plausible-subscription-change-plan.webp')} width="1144" height="696" loading="lazy" decoding="async" />
 </div>
 
 Select your new plan, tier and billing frequency (monthly or yearly), then click the button under that plan, such as **Upgrade to Business** or **Change billing interval**.
 
-<div class="browser">
-    <img alt="Preview plan changes" src={useBaseUrl('img/v2/preview-plan-changes.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible plan picker with the pageview slider, monthly or yearly billing and the Starter, Growth, Business and Enterprise plans" src={useBaseUrl('img/plausible-subscription-choose-plan.webp')} width="1300" height="739" loading="lazy" decoding="async" />
 </div>
 
 You'll see a summary of the change:
@@ -26,8 +26,8 @@ You'll see a summary of the change:
 
 Click **Confirm plan change** to apply.
 
-<div class="browser">
-    <img alt="Confirm plan change" src={useBaseUrl('img/v2/confirm-plan-change.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible plan change summary with the amount due now, the next payment and the Confirm plan change button" src={useBaseUrl('img/plausible-subscription-confirm-plan-change.webp')} width="1147" height="786" loading="lazy" decoding="async" />
 </div>
 
 Your subscription renews automatically and you can change or [cancel](cancel-subscription.md) at any time.

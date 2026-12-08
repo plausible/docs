@@ -154,7 +154,7 @@ You can track any button or element click as a goal without writing JavaScript. 
   <img alt="Add a CSS class name to a WordPress block" src={useBaseUrl('img/wordpress-css-class-name.png')} />
 </div>
 
-The event won't appear until you add a matching goal. In your [site settings](website-settings.md), open **Goals**, click **+ Add goal**, choose **Custom event** and enter the event name (`Signup Submit` for the example above). See [custom event goals](custom-event-goals.md) for the full reference.
+The event won't appear until you add a matching goal. In your [site settings](website-settings.md), open **Goals**, click **Add goal**, choose **Custom event** and enter the event name (`Signup Submit` for the example above). See [custom event goals](custom-event-goals.md) for the full reference.
 
 ### Send custom properties with events
 

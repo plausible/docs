@@ -60,7 +60,7 @@ If you want to track ecommerce revenue, here's how to enable it:
 
 ### Step 1: Add a new custom event and specify the currency of your choice
 
-Go to your [site settings](website-settings.md) and in the **Goals** section click on the **Add goal** button. Choose **Custom event** as the goal trigger, enter the goal name in the **Event name** field, switch to **Enable Revenue Tracking** and set the base currency of your choice. This currency will be used for total and average revenue metrics in the dashboard. Note that the currency for a specific event cannot be changed later.
+Go to your [site settings](website-settings.md) and in the **Goals** section click the **Add goal** button and choose **Custom event**. Enter the goal name in the **Event name** field, switch on **Enable revenue tracking** and set the base currency of your choice. This currency will be used for total and average revenue metrics in the dashboard. Note that the currency for a specific event cannot be changed later.
 
 <div class="browser screenshot-padded" style={{maxWidth: '480px'}}>
 <img alt="Plausible Add goal form for a custom event with revenue tracking enabled and EUR selected as the currency" src={useBaseUrl('img/plausible-ecommerce-revenue-goal-currency.webp')} width="496" height="618" loading="lazy" decoding="async" />

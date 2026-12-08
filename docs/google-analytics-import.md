@@ -66,10 +66,10 @@ Here's how you can import your historical Google Analytics stats into your Plaus
 
 1. Go to the Plausible Analytics [site settings](website-settings.md) for the website you'd like to import the data for.
 
-2. In the **Imports & exports** section, find the **Import data** panel. You can link your Google account to your Plausible account by clicking on the **Google Analytics** button.
+2. In the **Imports & exports** section, find the **Import data** panel. You can link your Google account to your Plausible account by clicking the **Import from Google Analytics** button.
 
-<div class="browser">
-<img alt="Import Google Analytics data into Plausible" src={useBaseUrl('img/import-google-analytics-data.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Imports and exports settings with the Import from Google Analytics button highlighted" src={useBaseUrl('img/plausible-google-analytics-import-button.webp')} width="1144" height="421" loading="lazy" decoding="async" />
 </div>
 
 3. After linking Plausible to your Google account, you'll see a drop-down selection menu listing all the existing Google Analytics properties associated with the connected Google account. Select the property that you'd like to import and click on the **Continue** button.
@@ -112,8 +112,8 @@ Plausible imports aggregated reports through the Google Analytics Data API, rath
 
 Data you have imported can be deleted by returning to your site's **Imports & exports** settings page and clicking the trash icon next to the import in the **Import data** panel. This action won't affect the native data you have collected using our script directly.
 
-<div class="browser">
-<img alt="Delete Google Analytics data from Plausible" src={useBaseUrl('img/delete-google-analytics-data.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Import data panel with a Google Analytics import and its trash icon highlighted" src={useBaseUrl('img/plausible-google-analytics-import-delete.webp')} width="1144" height="421" loading="lazy" decoding="async" />
 </div>
 
 ## Can I delete my Google Analytics account after a successful import?

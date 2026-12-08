@@ -20,14 +20,14 @@ Do you run a store and want to track purchases? Do you have a contact form and w
 
 To get started with **Pageview Goals**, go to [your website's settings](website-settings.md) in Plausible Analytics and visit the **Goals** section. You should see an empty list with a prompt to add a goal.
 
-Click the **+ Add goal** button to go to the goal creation form.
+Click the **Add goal** button and choose **Pageview**.
 
-Select `Pageview` as the goal trigger and enter the pathname of the page you would like your visitors to hit, or select the same from the dropdown. The pathname must match the page path you can see in your Plausible Analytics dashboard.
+Enter the pathname of the page you would like your visitors to hit, or select the same from the dropdown. The pathname must match the page path you can see in your Plausible Analytics dashboard.
 
 Next, you'll see the Display Name field, pre-filled based on the pathname. You can optionally edit it now or at any time later.
 
-<div class="browser">
-<img alt="Add your pageview goal" src={useBaseUrl('img/add-pageview-goal.png')} />
+<div class="browser screenshot-padded" style={{maxWidth: '480px'}}>
+<img alt="Plausible Add goal form for a pageview goal with the page path /pricing and the display name Visit /pricing" src={useBaseUrl('img/plausible-pageview-goal-add.webp')} width="464" height="476" loading="lazy" decoding="async" />
 </div>
 
 ### Narrow goals with custom properties

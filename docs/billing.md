@@ -107,7 +107,7 @@ Paddle, our reseller and merchant of record, handles sales tax. If your organiza
 
 ## How do I change my VAT number?
 
-Paddle does not allow editing the VAT number on an existing subscription. To update it, cancel your subscription in the **Subscription** section of your settings a day or two before your next renewal, then subscribe again right away from the same Plausible account with the correct VAT details. All your Plausible data, sites and settings stay unchanged during this process.
+Paddle does not allow editing the VAT number on an existing subscription. To update it, cancel your subscription in the **Subscription** section of your settings a day or two before your next renewal, then subscribe again right away from the same Plausible account with the correct VAT details. All your Plausible data, sites and settings stay unchanged during this process. Your settings then list the invoices of the new subscription only, so keep Paddle's invoice emails for the earlier payments.
 
 ## How do I change my billing address?
 
@@ -115,7 +115,7 @@ Open any invoice and click **Edit business address** to update your street addre
 
 ## How do I change the country on my subscription?
 
-Paddle does not allow changing the country on an existing subscription due to tax regulations. To switch countries, cancel your subscription in the **Subscription** section of your settings a day or two before your next renewal, then subscribe again right away from the same Plausible account with the new country. All your Plausible data, sites and settings stay unchanged during this process.
+Paddle does not allow changing the country on an existing subscription due to tax regulations. To switch countries, cancel your subscription in the **Subscription** section of your settings a day or two before your next renewal, then subscribe again right away from the same Plausible account with the new country. All your Plausible data, sites and settings stay unchanged during this process. Your settings then list the invoices of the new subscription only, so keep Paddle's invoice emails for the earlier payments.
 
 ## What happens if I exceed my pageview limit?
 
