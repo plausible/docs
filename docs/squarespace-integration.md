@@ -62,7 +62,7 @@ Test the redirect while logged out of Squarespace or in a private browser window
 
 To configure a goal, go to [your website's settings](website-settings.md) in your Plausible account and visit the **Goals** section. You should see an empty list with a prompt to add a goal.
 
-Click on the **+ Add goal** button to go to the goal creation form. Select `Pageview` as the goal trigger and enter the page path that you want to track ( i.e. **/thank-you**).
+Click the **Add goal** button and choose **Pageview**. Enter the page path that you want to track ( i.e. **/thank-you**).
 
 [Here's more information](https://plausible.io/docs/pageview-goals) about creating pageview goals in your Plausible account.
 

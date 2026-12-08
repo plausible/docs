@@ -53,7 +53,7 @@ To count more than one length of time, such as 2 and 5 minutes, add the script o
 
 ## 2. Add the goal in your site settings
 
-Go to your [site settings](website-settings.md), open **Goals**, click **+ Add goal**, choose **Custom event** and enter `Stayed 5 Minutes` (with your own number if you changed it).
+Go to your [site settings](website-settings.md), open **Goals**, click **Add goal**, choose **Custom event** and enter `Stayed 5 Minutes` (with your own number if you changed it).
 
 ## 3. See the visitors in your dashboard
 

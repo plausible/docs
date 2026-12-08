@@ -7,7 +7,9 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Our payment processor Paddle sends an invoice by email automatically after each payment. You can also view past invoices from your Plausible account. Paddle doesn't issue credit notes or receipts for refunds, so a refund has no separate document.
 
-Log in to your Plausible account. In the top right menu, click your account name and open the settings. Scroll down in the **Subscription** section to see a list of all invoices. Select an invoice to open it in a new browser tab.
+Log in to your Plausible account. In the top right menu, click your account name and open the settings. In the **Subscription** section, the **Invoices** tile lists the paid invoices of your current subscription, newest first. Click **Show more** to see more than the latest three. Select an invoice to open it in a new browser tab.
+
+If you canceled and subscribed again, for example to change the country on your subscription, the invoices from your earlier subscription aren't listed. You'll find them in the invoice emails Paddle sent after each of those payments.
 
 To save a PDF copy, use your browser's **Print** command and select **Save as PDF** as the destination.
 

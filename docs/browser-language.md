@@ -41,7 +41,7 @@ If you use our [NPM package](npm-package.md), pass the same `customProperties` o
 
 ## 2. Add the property in your site settings
 
-Go to your [site settings](website-settings.md), open the **Custom Properties** section and add `language`. You can also add it with one click once the first pageviews with it have come in.
+Go to your [site settings](website-settings.md), open the **Custom properties** section and add `language`. You can also add it with one click once the first pageviews with it have come in.
 
 ## 3. See your stats by language
 

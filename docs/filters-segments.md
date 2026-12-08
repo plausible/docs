@@ -27,7 +27,7 @@ You can remove all your filters by hitting the `Esc` key on your keyboard or by 
 ## Use the "Filter" button for more powerful segmenting and matching
 
 <div class="browser screenshot-padded">
-    <img alt="Plausible Filter menu with segments, pages, sources, locations, devices, goals and custom properties" src={useBaseUrl('img/v2/custom-filter.webp')} width="1088" height="531" loading="lazy" decoding="async" />
+<img alt="Plausible Filter menu with segments, pages, sources, locations, devices, goals and custom properties" src={useBaseUrl('img/plausible-filter-menu.webp')} width="1128" height="550" loading="lazy" decoding="async" />
 </div>
 
 When you’re trying to understand and analyze your traffic, the **Filter** button gives you more control. Click it and choose a dimension such as **Page**, **Source**, **Location** or **Goal**. Some dimensions are grouped in submenus. For example, **Page** contains **Page**, **Entry page** and **Exit page**.
@@ -44,8 +44,8 @@ You can filter your stats by multiple sources, countries, pages and more, all at
 
 After choosing a filter dimension, type in its search field to find a particular country, referral source or page on your site. Select the matching values you want to include, then click **Done**. You can select multiple values without scrolling through the full list.
 
-<div class="browser">
-    <img alt="Page filter search for dashboard, with matching page paths and checkboxes for selecting multiple pages" src={useBaseUrl('img/v2/filter-typing.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Page filter search for blog, with matching page paths and checkboxes for selecting multiple pages" src={useBaseUrl('img/plausible-filter-page-search.webp')} width="1128" height="550" loading="lazy" decoding="async" />
 </div>
 
 ### Exclude specific segments of traffic
@@ -76,8 +76,8 @@ Learn more on how Plausible [handles cross-subdomain tracking here](subdomain-ho
 
 Click on any metric in the dashboard or use the **Filter** button to filter your audience to a desired segment. After completing your segment, click the **Save as segment** (star icon) option next to the filter pills.
 
-<div class="browser">
-    <img alt="Save as segment star button beside the active Entry page and Channel filters" src={useBaseUrl('img/save-filtered-dashboard-as-segment.png')} />
+<div class="browser screenshot-padded">
+<img alt="Save as segment star button beside the active Entry page and Channel filters" src={useBaseUrl('img/plausible-segments-save-as-segment.webp')} width="1112" height="84" loading="lazy" decoding="async" />
 </div>
 
 Segments can be saved either as "personal segments" (these are visible only to you) or as "site segments" (these are visible to all the team members that have access to your dashboard).
@@ -88,8 +88,8 @@ Choose the type of segment you want to create, give it a recognizable name and c
 
 Click the **Filter** button and open **Segment** to view your saved segments. Click on a segment to open it in your dashboard.
 
-<div class="browser">
-    <img alt="Saved segments listed in the Segment submenu of the Plausible Filter menu" src={useBaseUrl('img/v2/open-segments.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Saved segments listed in the Segment submenu of the Plausible Filter menu" src={useBaseUrl('img/plausible-segments-filter-menu.webp')} width="1228" height="550" loading="lazy" decoding="async" />
 </div>
 
 The **Segment** entry is only visible after you save your first segment.

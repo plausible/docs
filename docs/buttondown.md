@@ -15,9 +15,9 @@ Newsletter signups won’t show up automatically in your Plausible dashboard. Yo
 
 To configure a goal, go to your website’s settings in your Plausible Analytics account and visit the **Goals** section. You should see a prompt to add a goal.
 
-Click on the **+ Add goal** button to go to the goal creation form.
+Click the **Add goal** button and choose **Custom event**.
 
-Select `Custom event` as the goal trigger and enter this exact name: `Subscribe`.
+Enter this exact name: `Subscribe`.
 
 <div class="browser">
 <img alt="Add Subscribe goal" src={useBaseUrl('img/add-a-subscribe-goal.png')} />
@@ -31,9 +31,9 @@ You'll see **Subscribe** goal as soon as the first subscriber has been tracked. 
 
 Outbound link clicks won’t show up automatically in your Plausible dashboard. You’ll have to configure the goal for them to show up.
 
-To configure a goal, go to your website’s settings in your Plausible Analytics account and visit the **Goals** section like you just did above. Click on the **+ Add goal** button to go to the goal creation form.
+To configure a goal, go to your website’s settings in your Plausible Analytics account and visit the **Goals** section like you just did above. Click the **Add goal** button and choose **Custom event**.
 
-Select `Custom event` as the goal trigger and enter this exact name: `Outbound Link: Click`.
+Enter this exact name: `Outbound Link: Click`.
 
 Next, click on the **Add goal** button to be taken back to the Goals page. After you've completed this process, all the external link clicks will start being tracked and will be displayed in the **Goals** tab of your Plausible Analytics dashboard. 
 

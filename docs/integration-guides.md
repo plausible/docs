@@ -161,7 +161,7 @@ To serve the tracker and send events through your own domain, follow our [proxy 
 
 <span id="data-studio-connector" />
 
-See [Accessing your Plausible data](data-access.md) for the [Stats API](stats-api.md), [MCP server](mcp.md), exports and [warehouse connectors](data-pipelines.md). To build client reports, use our [Looker Studio connector](https://plausible.io/looker-studio-connector) on the [Business plan](subscription-plans.md). Follow the [connector setup guide](looker-studio.md) to get started.
+See [Accessing your Plausible data](data-access.md) for the [Stats API](stats-api.md), [MCP server](mcp.md), exports and [warehouse connectors](data-pipelines.md). To build client reports, use our [Data Studio connector](https://plausible.io/looker-studio-connector) on the [Business plan](subscription-plans.md). Follow the [connector setup guide](looker-studio.md) to get started.
 
 ### Monitoring and automation
 

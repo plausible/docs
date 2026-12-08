@@ -12,8 +12,8 @@ If you have multiple websites in your Plausible account, the **Consolidated View
 
 It looks just like any other Plausible dashboard, but the data includes all your sites instead of just one. This way you can get detailed insights into individual site performance and a holistic view of your whole network too.
 
-<div class="browser">
-    <img alt="Consolidated traffic view" src={useBaseUrl('img/v2/consolidated-view.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Sites page for Your Team with the All sites consolidated view card highlighted" src={useBaseUrl('img/plausible-consolidated-view-sites.webp')} width="1136" height="579" loading="lazy" decoding="async" />
 </div>
 
 ## When a consolidated view is useful
@@ -37,8 +37,8 @@ When you add a new site to your team, it will automatically be included in the c
 
 Just like a regular site, a consolidated view has its own settings. You can access the settings directly from the Sites page, or the site picker menu on the top left of the consolidated dashboard.
 
-<div class="browser">
-    <img alt="Consolidated traffic view" src={useBaseUrl('img/v2/consolidated-view-settings.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible settings for the consolidated view with General, Goals, Custom properties and Email reports" src={useBaseUrl('img/plausible-consolidated-view-settings.webp')} width="1128" height="284" loading="lazy" decoding="async" />
 </div>
 
 ### Timezone

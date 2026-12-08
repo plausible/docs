@@ -39,7 +39,7 @@ It catches clicks on all email and phone links on the page, including ones you a
 
 ## Add the goals in your site settings
 
-Go to your [site settings](website-settings.md), open **Goals**, click **+ Add goal**, choose **Custom event** and add the event names you used: `Email Link Click` and `Phone Link Click` for option 1, or `Email Link: Click` and `Phone Link: Click` for option 2.
+Go to your [site settings](website-settings.md), open **Goals**, click **Add goal**, choose **Custom event** and add the event names you used: `Email Link Click` and `Phone Link Click` for option 1, or `Email Link: Click` and `Phone Link: Click` for option 2.
 
 ## See the clicks in your dashboard
 

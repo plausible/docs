@@ -31,9 +31,9 @@ There are two places to create a team:
 
 On the team setup page:
 
-* If you're viewing "My personal sites", choose what happens to your personal sites. **Move into this team** (selected by default) moves your sites into the new team with their stats, guests and subscription. **Start with an empty team** leaves your personal sites and subscription where they are. If you're viewing another team, the new team always starts empty.
+* If you're viewing "My personal sites", choose what happens to your personal sites. **Move into this team** (selected by default) moves your sites into the new team with their stats, guests and subscription. **Start with an empty team** leaves your personal sites and subscription where they are. On a plan without team members, such as Starter, moving your sites into a team needs an upgrade first, while an empty team is still possible. If you're viewing another team, the new team always starts empty.
 * Give the name to your team.
-* Invite individual team members. You can invite any email address. It doesn't necessarily need to be an email address from your company. You can invite existing Plausible users or people who don't have a Plausible account. You can also turn any existing guest into a team member. 
+* Invite individual team members. You can invite any email address. It doesn't necessarily need to be an email address from your company. You can invite existing Plausible users or people who don't have a Plausible account. People who are already guests on your sites can't be invited here: create the team first, then change their role under **Guests** in **Team Settings → General** (see [Managing team member roles](#managing-team-member-roles)).
 * Assign individual team members their roles
 * Click on the **Create team** button to finish the process. Click **Cancel** to leave without creating a team
 
@@ -81,6 +81,8 @@ You can change the role of a team member at any time:
 * Choose a new role for the user
 
 That's it. The team member now has a different role.
+
+To turn a guest into a team member, change their role the same way in the **Guests** list below the team members. The new role applies straight away and they get an email about it, with no invitation to accept.
 
 You need to be an owner or an admin of a team to change team member roles. Only owners can grant the **Owner** role or change another owner's role. Admins cannot promote themselves or other members to Owner.
 
@@ -154,7 +156,7 @@ You can also invite external collaborators as guests and give them access to spe
 
 * Go into [the site settings](website-settings.md) of the website you'd like to invite guests to
 * Click on the **People** section on the left-hand sidebar
-* Click on the **Invite New Guest** button
+* Click on the **Invite new guest** button
 * Enter the email address of the person you'd like to invite. If you invite a new person to Plausible, they will need to register for a Plausible account with the exact email address that you invited
 * Assign the role for the invited user. You can choose between two different roles:
 

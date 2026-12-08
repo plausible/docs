@@ -330,7 +330,7 @@ Click **Save**.
 
 ### 3. Create a custom event goal in your Plausible account
 
-Custom events only show up in your dashboard once you've added a matching goal. In [your website's settings](website-settings.md), open **Goals**, click **+ Add goal**, choose `Custom event` and enter the event name exactly. In this example, that's `Form Submit` (the `+` becomes a space). Click **Add goal**.
+Custom events only show up in your dashboard once you've added a matching goal. In [your website's settings](website-settings.md), open **Goals**, click **Add goal**, choose `Custom event` and enter the event name exactly. In this example, that's `Form Submit` (the `+` becomes a space). Click **Add goal**.
 
 ### 4. Your goal is now tracking
 

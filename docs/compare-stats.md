@@ -54,7 +54,7 @@ The comparison can be aligned by day of the week or by exact calendar date. Matc
 
 The alternative option in the comparison drop-down is to **Match exact date**. When choosing Sunday January 1st to January 7th 2023 as the primary date range and matching by exact date, the year over year comparison will be against Saturday January 1st to January 7th 2022.
 
-But when **Match day of the week** is selected, the comparison will be against Sunday January 2nd to January 8th 2022 instead. It's still compared to the same amount of time but the secondary date range is aligned by day of the week to get more accurate data.
+But when **Match day of week** is selected, the comparison will be against Sunday January 2nd to January 8th 2022 instead. It's still compared to the same amount of time but the secondary date range is aligned by day of the week to get more accurate data.
 
 <div class="browser">
     <img alt="Match exact date" src={useBaseUrl('img/v2/comparison-match-exact-date.webp')} />

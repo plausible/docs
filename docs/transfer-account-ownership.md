@@ -39,6 +39,6 @@ Resetting the password does not disable [two-factor authentication (2FA)](2fa.md
 
 We recommend keeping at least two people in your organization as team owners, each using their own Plausible account. This lets another owner continue managing the team, sites and subscription when one person is unavailable.
 
-If your sites are under **My personal sites**, [create a team](users-roles.md#creating-a-new-team) and add another owner. For an existing team, an owner can invite someone or change an existing member's role in **Team Settings → General**. Make sure any new owner accepts their invitation before you rely on their access.
+If your sites are under **My personal sites**, [create a team](users-roles.md#creating-a-new-team) and add another owner. Someone who is already a guest on your sites gets the Owner role after the team is created, from the **Guests** list in **Team Settings → General**. For an existing team, an owner can invite someone or change an existing member's or guest's role in **Team Settings → General**. Make sure any new owner accepts their invitation before you rely on their access.
 
 An Admin, Editor or Guest is not a backup owner. Set up another **Owner** before planned leave or a departure, or after recovering access.

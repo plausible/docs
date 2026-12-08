@@ -26,11 +26,11 @@ Annotations show up as markers along the bottom of the main traffic chart. When 
 
 ## Add an annotation
 
-Hover over the date on the chart where you want to place the annotation. Right-click to open the context menu and select **Add note**. Write a short note describing the event and choose whether it should be personal or shared with your team. Save it and the annotation will appear on the chart immediately.
+Hover over the date on the chart where you want to place the annotation. Right-click to pin the tooltip for that date and select **Add note**. Write a short note describing the event and choose whether it should be personal or shared with your team. Save it and the annotation will appear on the chart immediately.
 
 ## Edit or delete an annotation
 
-Hover over the date on the chart where an annotation exists. Right-click to open the context menu and choose to edit the note or delete the annotation entirely. You can always edit or delete your personal annotations. Only team members with editor access or above can add, edit or delete site annotations.
+Hover over the date on the chart where an annotation exists. Right-click to pin the notes for that date, then click the pencil icon next to the note. Edit the note and save it, or click **Delete note** to remove the annotation entirely. You can always edit or delete your personal annotations. Only team members with editor access or above can add, edit or delete site annotations.
 
 <div class="browser">
 <img alt="Edit or delete an annotation" src={useBaseUrl('img/edit-delete-annotation.png')} />
@@ -38,7 +38,7 @@ Hover over the date on the chart where an annotation exists. Right-click to open
 
 ## Limits
 
-Each site can have up to 500 annotations. Personal notes and site notes from all team members count towards the same limit. Each note can be up to 255 characters long. 
+Each site can have up to 500 annotations. Personal notes and site notes from all team members count towards the same limit. Each note can be up to 250 characters long. 
 
 ## Practical uses
 

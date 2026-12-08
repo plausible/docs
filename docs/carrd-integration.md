@@ -55,7 +55,7 @@ Now you can go to your Carrd website and verify that Plausible script has been a
 As an alternative to custom events, check out [pageview goals](pageview-goals.md). Since pageviews are collected automatically, you don’t need to change your website’s code to measure pageview goals. This makes pageview goals the easiest way to start tracking any type of conversions.
 :::
 
-You can enable form submission tracking as an optional measurement when adding a new site to your Plausible account. If the site has already been added to your account, you can control how data is collected in the **Site Installation** area of the **General** section in your [site settings](website-settings.md).
+You can enable form submission tracking as an optional measurement when adding a new site to your Plausible account. If the site has already been added to your account, turn on **Form submissions** under **Default tracking** in the **Tracking** area of the **General** section in your [site settings](website-settings.md).
 
 ## Tracking button clicks and other links on your Carrd site
 
@@ -75,7 +75,7 @@ To be sure of your element's ID, you can use your browser's dev tool to inspect 
 
 Keep your [current Plausible tracking snippet](plausible-script.md) installed. Add the code below alongside it; it does not replace your tracking snippet.
 
-Here's the code you will need to insert in the `<head>` section of the page where the element ID that you want to track is located. You can use the **Custom Code** feature to do this similarly to how you've inserted the Plausible snippet into your site.
+Here's the code you will need to insert in the `<head>` section of the page where the element ID that you want to track is located. Add another **Embed** element with **Type** set to **Code** and **Style** set to **Hidden** and **Head**, the same way you inserted the Plausible snippet into your site.
 
 Make sure to change the `elementId` line in the code below to include the ID attribute of the element you want to track (`buttons01` in our example).
 
@@ -109,7 +109,7 @@ When you send custom events to Plausible, they won't show up in your dashboard a
 
 To configure a goal, go to [your website's settings](website-settings.md) in your Plausible account and visit the **Goals** section.
 
-Click on the **+ Add goal** button to go to the goal creation form. Select `Custom event` as the goal trigger and enter the name of the custom event you are triggering. The name must be an exact match to the one you added to your site for the conversions to show up in your dashboard.
+Click the **Add goal** button and choose **Custom event**. Enter the name of the custom event you are triggering. The name must be an exact match to the one you added to your site for the conversions to show up in your dashboard.
 
 So in our example where we added a goal name `plausible-event-name=Button+Click` to the Carrd site, the goal to add in the Plausible account is `Button Click` (plus is replaced by a space).
 

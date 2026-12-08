@@ -9,8 +9,8 @@ Log in to your Plausible account. In the top right menu, click your account name
 
 Go to the **Subscription** section and click **Cancel plan**.
 
-<div class="browser">
-    <img alt="Cancel your Plausible subscription" src={useBaseUrl('img/v2/account-settings-cancel-subscription.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Subscription settings with the Cancel plan button highlighted" src={useBaseUrl('img/plausible-subscription-cancel-plan.webp')} width="1144" height="760" loading="lazy" decoding="async" />
 </div>
 
 ## What happens after you cancel
