@@ -35,7 +35,9 @@ Jump to the setup steps for [Claude](#connect-in-claude), [ChatGPT](#connect-in-
 
 ### Connect in Claude
 
-Start the setup on the web or in Claude Desktop.
+The easiest way is to add Plausible from its listing in the [Claude directory](https://claude.ai/directory/plausible-analytics). Open the listing, add Plausible to Claude, then sign in to Plausible, select the team you want to use and approve access.
+
+You can also add Plausible as a custom connector. Start the setup on the web or in Claude Desktop.
 
 1. Go to **Customize → Connectors**.
 2. Click **+ Add**, then **Add custom connector**.
