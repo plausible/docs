@@ -26,7 +26,7 @@ Looking for visits that AI assistants send to your website? That is a different 
 
 ## Connect to Plausible
 
-Jump to the setup steps for [Claude](#connect-in-claude), [ChatGPT](#connect-in-chatgpt), [Grok](#connect-in-grok) or [Cursor](#connect-in-cursor). For other assistants, follow these steps:
+Jump to the setup steps for [Claude](#connect-in-claude), [ChatGPT](#connect-in-chatgpt-or-codex), [Grok](#connect-in-grok) or [Cursor](#connect-in-cursor). For other assistants, follow these steps:
 
 1. Open your assistant's settings for adding an MCP server or external connection. The name and location of this setting depend on your assistant.
 2. Add the server URL: `https://plausible.io/mcp`.
@@ -48,7 +48,9 @@ The Free plan allows one custom connector. On Team and Enterprise plans, an owne
 
 [Try your first question](#try-your-first-question).
 
-### Connect in ChatGPT
+### Connect in ChatGPT or Codex
+
+**In ChatGPT on the web:**
 
 1. On the ChatGPT website, go to **Plugins**.
 2. Click **+**, then **Add custom MCP server**.
@@ -57,6 +59,14 @@ The Free plan allows one custom connector. On Team and Enterprise plans, an owne
 5. Complete the sign-in to Plausible, select your team and approve access.
 
 Availability depends on your ChatGPT plan and workspace permissions. On Business, admins and owners can create and publish custom connections. On Enterprise and Edu, admins can also authorize selected members to create and test connections; only admins and owners can publish them for the workspace. See [OpenAI's connection guide](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) for current requirements.
+
+**In the Codex app:**
+
+1. Open **Settings → Plugins → MCPs** and add an MCP server.
+2. Name it **Plausible** and enter `https://plausible.io/mcp` as the server URL.
+3. Save the server, then sign in to Plausible when prompted, select your team and approve access.
+
+See [OpenAI's MCP setup guide](https://learn.chatgpt.com/docs/extend/mcp?surface=app) for details.
 
 [Try your first question](#try-your-first-question).
 
