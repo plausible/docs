@@ -79,3 +79,30 @@ jobs:
         printf 'AccessKey: %s\n' "$BUNNY_API_KEY" |
           curl -sS --fail-with-body --proto '=https' --max-time 60 -X POST -H @- \
             "https://api.bunny.net/pullzone/$BUNNY_ZONE_ID/purgeCache"
+
+  upload:
+    name: Upload to object storage
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: production
+    permissions: {}
+    steps:
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+      with:
+        name: site
+        path: build/
+
+    - name: Install rclone
+      run: sudo apt-get update -q && sudo apt-get install -y -q rclone
+
+    - name: Sync to bucket
+      env:
+        RCLONE_CONFIG_STATIC_TYPE: s3
+        RCLONE_CONFIG_STATIC_PROVIDER: Other
+        RCLONE_CONFIG_STATIC_ENDPOINT: ${{ secrets.STATIC_SITES_S3_ENDPOINT }}
+        RCLONE_CONFIG_STATIC_REGION: europe-1
+        RCLONE_CONFIG_STATIC_NO_CHECK_BUCKET: "true"
+        RCLONE_CONFIG_STATIC_ACCESS_KEY_ID: ${{ secrets.STATIC_SITES_S3_ACCESS_KEY_ID }}
+        RCLONE_CONFIG_STATIC_SECRET_ACCESS_KEY: ${{ secrets.STATIC_SITES_S3_SECRET_ACCESS_KEY }}
+      run: rclone sync --checksum --fast-list -v build/ static:plausible-static-sites/docs/
