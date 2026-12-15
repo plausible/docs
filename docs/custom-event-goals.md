@@ -302,8 +302,8 @@ The first argument to this function ("Signup" in this case) is the name of your 
 The second (optional) argument to the `plausible` function is an object with that currently supports the following options:
 
 * `callback` - a function that is called for every event after it's logged, ignored or errored.
-* `props` - an object with custom properties. Read more and see examples [here](/custom-props/for-custom-events)
-* `revenue` - an object with revenue tracking fields. Read more and see examples [here](ecommerce-revenue-tracking.md)
+* `props` - an object with custom properties. See examples of [custom properties for events](/custom-props/for-custom-events).
+* `revenue` - an object with revenue tracking fields. See [revenue tracking examples](ecommerce-revenue-tracking.md).
 * `interactive` - whether to include the event in bounce rate calculations (defaults to true).
 
 Here's an example of the options argument using the `callback` and `props` options.
