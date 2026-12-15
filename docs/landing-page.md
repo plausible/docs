@@ -7,8 +7,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 When you log into your Plausible Analytics account, you are met with [the **Sites page**](https://plausible.io/sites), which lists all the websites you have access to.
 
-<div class="browser">
-    <img alt="Plausible Analytics" src={useBaseUrl('img/v2/list-of-sites.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Sites page for Your Team with the consolidated view, the site cards and the Most visitors sort menu" src={useBaseUrl('img/plausible-sites-list.webp')} width="1136" height="642" loading="lazy" decoding="async" />
 </div>
 
 In the top right, you can access your account settings, switch between teams or log out of your account. Further down the Sites page, you have the search box on the left so you can quickly find any site. And, the sort menu and the **Add website** button on the right so you can [add a new site](add-website.md) to your account.

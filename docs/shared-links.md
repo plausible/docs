@@ -20,8 +20,8 @@ See how to [invite team members and set user roles](users-roles.md)
 
 Go to the **Visibility** area of your website settings and find the **Shared links** section. Click the **Add shared link** button. A modal will open up where you will find the following options.
 
-<div class="browser">
-<img alt="share stats with collaborators" src={useBaseUrl('img/shared-links-in-plausible-analytics.png')} />
+<div class="browser screenshot-padded" style={{maxWidth: '480px'}}>
+<img alt="Plausible New shared link form with a name, password protection switched on and the Limit to segment option" src={useBaseUrl('img/plausible-shared-links-new-link.webp')} width="464" height="452" loading="lazy" decoding="async" />
 </div>
 
 ## Shared link options

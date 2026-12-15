@@ -28,12 +28,12 @@ In your Cloudflare account, click on the "Compute (Workers" > 'Workers & Pages' 
 This is optional but you can change the service name to give your worker a more meaningful name. It's also fine to keep the random name that Cloudflare generates by default. Then click on the 'Deploy' button.
 
 <div class="browser">
-<img alt="Deploy CloudFlare worker" src={useBaseUrl('img/deploy-cloudflare-worker.png')} />
+<img alt="Deploy CloudFlare worker" src={useBaseUrl('img/deploy-cloudflare-worker.webp')} />
 </div>
 
 ## Step 3: Get your snippet
 
-In the **Site Installation** area of the **General** section in your [site settings](website-settings.md) you can see
+In the **General** section of your [site settings](website-settings.md), click **Review** next to **Site installation** in the **Tracking** area to see
 the snippet specific for your site. It will look similar to the following:
 
 ```html
@@ -51,7 +51,7 @@ Your snippet will have a different script location than the example above. Look 
 Next click on the 'Edit Code' button, remove the default code that Cloudflare presents and paste the code that we present below instead.
 
 <div class="browser">
-<img alt="Edit CloudFlare worker" src={useBaseUrl('img/edit-worker-code.png')} />
+<img alt="Edit CloudFlare worker" src={useBaseUrl('img/edit-worker-code.webp')} />
 </div>
 
 :::tip
@@ -111,7 +111,7 @@ async function postData(event) {
 Once you've added the above code to the worker, you can click on the blue 'Save and Deploy' button on the top right. On the confirmation message, do confirm that you want to save and deploy your worker by clicking on the 'Save and Deploy' button again.
 
 <div class="browser">
-<img alt="Paste Plausible code to CloudFlare worker" src={useBaseUrl('img/paste-plausible-code-to-cloudflare-worker.png')} />
+<img alt="Paste Plausible code to CloudFlare worker" src={useBaseUrl('img/paste-plausible-code-to-cloudflare-worker.webp')} />
 </div>
 
 ## Step 4: Make sure the script is accessible

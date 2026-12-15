@@ -35,8 +35,8 @@ After authorizing your Google account, you will be prompted to enter your Plausi
 
 Click the **New API Key** button and be sure to save the result as you will only see the key once. However, you can always delete the key and create a new one if you no longer remember what it is.
 
-<div class="browser">
-<img alt="Create your Plausible stats API key" src={useBaseUrl('img/create-stats-api-key-looker.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible API keys settings with the New API Key button highlighted" src={useBaseUrl('img/plausible-api-keys-new-key.webp')} width="1088" height="352" loading="lazy" decoding="async" />
 </div>
 
 Simply paste your API key into Data Studio when prompted. After that, you'll see a dropdown menu showing all the sites linked to your Plausible account.

@@ -10,7 +10,7 @@ If your site is using page paths with a `#` in the URL, you can use our **Hashed
 
 ## Update your snippet
 
-We display your snippet during the process of adding a new site to your account. You can also see the snippet within the **Site Installation** area of the **General** section in your [site settings](website-settings.md).
+We display your snippet during the process of adding a new site to your account. You can also find it in your [site settings](website-settings.md): in the **General** section, click **Review** next to **Site installation** in the **Tracking** area.
 
 Update the snippet to pass the following argument to `plausible.init`:
 

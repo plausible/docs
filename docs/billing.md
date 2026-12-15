@@ -153,16 +153,16 @@ Refunds are processed by Paddle and can take a few business days to show on your
 
 ## Why does my subscription say Enterprise?
 
-If we set up a custom plan for you, for example to raise your site or team member limit, it's shown as **Enterprise** in the **Subscription** section of your settings. 
+If we set up a custom plan for you, for example to raise your site or team member limit, it's shown as **Enterprise** in the **Subscription** section of your settings. A Business plan with more [sites](subscription-plans.md#need-more-than-10-sites) or [team members](subscription-plans.md#need-more-than-10-team-members) shows as Enterprise too, but keeps the Business features and price plus the higher limit.
 
 It includes the limits and features we set up for you. Enterprise-only features such as SSO are included only if they were added to your plan. See [Enterprise-only features](subscription-plans.md#enterprise-only-features), and [contact us](https://plausible.io/contact) if you'd like to add them.
 
 ## How do I update my payment method?
 
-In your settings, go to the **Subscription** section. Under **Current plan**, click **Billing details**.
+In your settings, go to the **Subscription** section under **Team**. Under **Current plan**, click **Billing details**.
 
 <div class="browser screenshot-padded">
-<img alt="Plausible subscription settings with the Billing details button under Current plan" src={useBaseUrl('img/plausible-subscription-billing-details.webp')} width="1136" height="332" loading="lazy" decoding="async" />
+<img alt="Plausible subscription settings with the Billing details button under Current plan" src={useBaseUrl('img/plausible-subscription-current-plan.webp')} width="1112" height="319" loading="lazy" decoding="async" />
 </div>
 
 ## Why did my payment fail?

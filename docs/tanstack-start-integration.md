@@ -20,7 +20,7 @@ The script tag is the simplest setup and picks up changes from your Plausible si
 
 ## Option 1: Add the script tag
 
-Add your snippet to the `scripts` list returned by `head()` in your root route. You can copy your snippet from the **Site Installation** area of the **General** section in your [site settings](website-settings.md).
+Add your snippet to the `scripts` list returned by `head()` in your root route. To copy your snippet, open the **General** section of your [site settings](website-settings.md) and click **Review** next to **Site installation** in the **Tracking** area.
 
 ```tsx title="src/routes/__root.tsx"
 import { createRootRoute } from '@tanstack/react-router'

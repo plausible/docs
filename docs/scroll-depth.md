@@ -43,8 +43,8 @@ Set the scroll depth percentage threshold (from 1% to 100%) and enter the pathna
 
 When creating a scroll depth goal, you can optionally narrow it down using custom properties. This lets you turn a broad goal into a more specific one by matching only events with certain property values. For example, you could create a 75% scroll depth goal for blog posts that only counts when author = jane_doe, letting you measure deep engagement specifically with that author’s content.
 
-<div class="browser">
-<img alt="Add goal form with a 90% scroll threshold for /blog/remove-google-analytics and an optional custom property" src={useBaseUrl('img/scroll-depth-goal.png')} />
+<div class="browser screenshot-padded" style={{maxWidth: '480px'}}>
+<img alt="Plausible Add goal form for a scroll depth goal with a 90% threshold on /blog" src={useBaseUrl('img/plausible-scroll-depth-goal-add.webp')} width="464" height="584" loading="lazy" decoding="async" />
 </div>
 
 Do you want to analyze the scroll depth for a specific section of your site? You can use an asterisk (`*`) to match patterns in your page path URLs. Asterisks can be placed on either end or in the middle of any page path URL. An asterisk stands for any part of the path, slashes included, so `/*blog/*` matches `/blog/my-post` as well as `/fr/blog/my-post`.

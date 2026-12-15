@@ -23,7 +23,7 @@ description: "Troubleshoot your Plausible Analytics installation. Diagnose why v
           "name": "Why are my own visits not showing in the dashboard?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Your visits may be blocked by a browser extension, ad blocker or VPN. The WordPress plugin also excludes logged-in admin visits by default. You can whitelist the Plausible script in your ad blocker settings, or set up a proxy to capture visits from users with blockers."
+            "text": "Your visits may be blocked by a browser extension, ad blocker or VPN. The WordPress plugin also doesn't track logged-in users by default. You can whitelist the Plausible script in your ad blocker settings, or set up a proxy to capture visits from users with blockers."
           }
         },
         {
@@ -195,7 +195,7 @@ If the verification tool has already confirmed that tracking is working, the res
 
 ### Are you on WordPress?
 
-The plugin excludes logged-in administrators by default. See [WordPress troubleshooting](wordpress-integration.md#admin-visits-are-not-showing) to track your own visits.
+The plugin doesn't track logged-in users by default, administrators included. See [WordPress troubleshooting](wordpress-integration.md#admin-visits-are-not-showing) to track your own visits.
 
 ### Is your visit being filtered out?
 

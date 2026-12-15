@@ -53,7 +53,7 @@ Optional measurements such as outbound links and file downloads are off by defau
 
 ## Option 2: Add the script tag
 
-Add your snippet to the `<head>` of your `index.html`. You can copy your snippet from the **Site Installation** area of the **General** section in your [site settings](website-settings.md). With the script tag, optional measurements are controlled in your site settings.
+Add your snippet to the `<head>` of your `index.html`. To copy your snippet, open the **General** section of your [site settings](website-settings.md) and click **Review** next to **Site installation** in the **Tracking** area. With the script tag, optional measurements are controlled in your site settings.
 
 ```html title="index.html"
 <head>

@@ -42,9 +42,9 @@ For a quick client question or a first draft of an update, [connect your AI assi
 - [Email reports](email-reports.md): schedule weekly or monthly reports sent directly to clients
 - [Traffic spike notifications](traffic-spikes.md): get alerted when a client site has unusual traffic
 
-Standard plans include up to 10 sites: one on Starter, up to 3 on Growth and up to 10 on Business. If you need more than 10, an Enterprise plan combines your monthly usage tier with a site allowance from one of our preset tiers, which can scale to thousands of sites. 
+Standard plans include up to 10 sites: one on Starter, up to 3 on Growth and up to 10 on Business. Running more? Add extra sites to your Business plan in blocks: up to 500 sites for $50 a month, with larger blocks that scale to thousands of sites. You still pay for your total traffic, not per site. See [how extra sites work](subscription-plans.md#need-more-than-10-sites) for the prices.
 
-Within your site allowance, you don't need a plan change every time you onboard a client. [Contact us](https://plausible.io/contact) with your total number of sites and combined monthly usage for a quote.
+Within your site allowance, you don't need a plan change every time you onboard a client. [Contact us](https://plausible.io/contact) with your total number of sites and combined monthly usage, and we'll set up the plan for you to choose.
 
 ## Billing across clients
 

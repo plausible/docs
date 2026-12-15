@@ -222,4 +222,4 @@ The following do not count toward the limit:
 - Email report recipients
 - People who view a shared link or an embedded dashboard based on a shared link
 
-Email report recipients and shared-link viewers do not get team or site login access. If they are also invited as a team member or site guest, they count from the invitation. See [pricing and subscription plans](subscription-plans.md) for the limits included with each plan.
+Email report recipients and shared-link viewers do not get team or site login access. If they are also invited as a team member or site guest, they count from the invitation. See [pricing and subscription plans](subscription-plans.md) for the limits included with each plan. If you need more than 10 team members, you can add them to your Business plan: see [extra team members](subscription-plans.md#need-more-than-10-team-members).

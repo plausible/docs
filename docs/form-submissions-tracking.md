@@ -21,8 +21,8 @@ All detected form submissions are grouped under one goal, and you can analyze wh
 
 By default, **Form submissions** is enabled when adding a new site to your Plausible account. You can enable or disable it by going to the **General** section of your [site settings](website-settings.md). In the **Tracking** area, use the **Form submissions** toggle under **Default tracking**. Your changes take effect automatically without needing to update the snippet on your site.
 
-<div class="browser">
-<img alt="Enable form submission tracking in Plausible site settings" src={useBaseUrl('img/v2/enable-form-submission-tracking.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible site settings with Form submissions switched on under Default tracking" src={useBaseUrl('img/plausible-form-submissions-setting.webp')} width="1104" height="711" loading="lazy" decoding="async" />
 </div>
 
 After you enable form submissions tracking, we will automatically add a new goal called `Form: Submission` to your site.

@@ -32,7 +32,7 @@ Now you can go to your website and verify whether Plausible Analytics script has
 
 The Sign In/Sign up flows are part of Ghost's [Portal](https://ghost.org/help/setting-up-portal/) app and it's an unified experience for all Ghost sites. You cannot customize these flows by adding an ID or CSS class.
 
-However, you can bypass this and customize your sign up flows by using a custom theme on the "[Creator plan](https://ghost.org/pricing/)" or higher. 
+However, you can bypass this and customize your sign up flows by using a custom theme on the "[Publisher plan](https://ghost.org/pricing/)" or higher. 
 
 If you're using a custom theme, you can keep your Plausible tracking snippet installed and add the event CSS class to the element that you want to track as explained in [this doc](https://plausible.io/docs/custom-event-goals).
 

@@ -21,9 +21,9 @@ Visits blocked by IP address, country, page or hostname are dropped before they 
 
 * Go into the [site settings](website-settings.md) of the website you'd like to block your activity from
 
-* Choose **IP Addresses** in the **Shields** entry in the left-hand menu
+* Choose **IP addresses** in the **Shields** entry in the left-hand menu
 
-* Click on the **Add IP Address** button to add a new address to the block list
+* Click on the **Add IP address** button to add a new address to the block list
 
 * You can manually insert an IP address (both IPv4 and IPv6 addresses are acceptable) or you can click to block your current public IP address which our system will find and display for you
 
@@ -59,7 +59,7 @@ If you prefer to block traffic from specific countries from being recorded in yo
 
 * Visit the site settings area for the dashboard in question
 * Choose **Countries** in the **Shields** entry in the left-hand menu
-* Then click on the **Add Country** button to add a new country to your block list
+* Then click on the **Add country** button to add a new country to your block list
 
 <div class="browser screenshot-padded" style={{maxWidth: '496px'}}>
 <img alt="Plausible Shields modal to add a country to the block list, with the country picker" src={useBaseUrl('img/plausible-shields-add-country.webp')} width="496" height="310" loading="lazy" decoding="async" />
@@ -75,7 +75,7 @@ If you prefer to permanently block traffic from specific pages or sections of yo
 
 * Visit the site settings area for the dashboard in question
 * Choose **Pages** in the **Shields** entry in the left-hand menu
-* Then click on the **Add Page** button to add a new page to your block list
+* Then click on the **Add page** button to add a new page to your block list
 * You can group different pages or dynamic URLs by using asterisks. For instance, if you'd like to block all the blog traffic from being recorded you can add something like (`/blog/*`)
 
 <div class="browser screenshot-padded" style={{maxWidth: '496px'}}>
@@ -94,7 +94,7 @@ If you prefer to only record traffic from specific hostnames (and block all the 
 
 * Visit the site settings area for the dashboard in question
 * Choose **Hostnames** in the **Shields** entry in the left-hand menu
-* Then click on the **Add Hostname** button to add a new hostname to your allow list
+* Then click on the **Add hostname** button to add a new hostname to your allow list
 
 You can group your hostnames when adding them to the allow list:
 
@@ -105,7 +105,7 @@ You can group your hostnames when adding them to the allow list:
 <img alt="Plausible Shields hostnames allow list with plausible.io and its subdomains" src={useBaseUrl('img/plausible-shields-hostnames-allow-list.webp')} width="1104" height="693" loading="lazy" decoding="async" />
 </div>
 
-Once added to the allow list, we will start blocking traffic from all the other hostnames within a few minutes. You can add up to 30 different hostnames. 
+Once added to the allow list, we will start blocking traffic from all the other hostnames within a few minutes. You can add up to 10 different hostnames. 
 
 You can see the list of all the hostnames that you're allowing the traffic from at any time. Click the trash icon next to a hostname to remove it from the allow list.
 

@@ -32,8 +32,8 @@ The comparison appears in four places across your dashboard:
 - **Breakdown tables** (Sources, Pages, Countries, etc.) show comparison data in a tooltip when you hover over a row
 - **Funnels** show the comparison-period value alongside each step, with changes in step completion and the overall funnel conversion rate. Revenue is also shown for both periods when the funnel contains a revenue-enabled goal
 
-<div class="browser">
-    <img alt="Match exact date" src={useBaseUrl('img/v2/stats-comparison-in-plausible-analytics.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible dashboard comparing the last 7 days with the previous period, with the date and comparison pickers highlighted" src={useBaseUrl('img/plausible-compare-stats-dashboard.webp')} width="1104" height="1967" loading="lazy" decoding="async" />
 </div> 
 
 As with everything else on the dashboard, we'll save your comparison preference for your next visit.
@@ -56,8 +56,8 @@ The alternative option in the comparison drop-down is to **Match exact date**. W
 
 But when **Match day of week** is selected, the comparison will be against Sunday January 2nd to January 8th 2022 instead. It's still compared to the same amount of time but the secondary date range is aligned by day of the week to get more accurate data.
 
-<div class="browser">
-    <img alt="Match exact date" src={useBaseUrl('img/v2/comparison-match-exact-date.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible comparison menu with Previous period and Match exact date selected" src={useBaseUrl('img/plausible-compare-stats-match-exact-date.webp')} width="1104" height="613" loading="lazy" decoding="async" />
 </div>
 
 ## Available comparison options

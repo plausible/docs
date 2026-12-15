@@ -7,10 +7,10 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Log in to your Plausible account. In the top right menu, click your account name and open the settings.
 
-Go to the **Subscription** section and click the **Change plan** button.
+Under **Team** in the settings menu, go to the **Subscription** section and click the **Change plan** button.
 
 <div class="browser screenshot-padded">
-<img alt="Plausible Subscription settings with the Change plan button" src={useBaseUrl('img/plausible-subscription-change-plan.webp')} width="1144" height="696" loading="lazy" decoding="async" />
+<img alt="Plausible Subscription settings with the Change plan button" src={useBaseUrl('img/plausible-subscription-settings.webp')} width="1112" height="879" loading="lazy" decoding="async" />
 </div>
 
 Select your new plan, tier and billing frequency (monthly or yearly), then click the button under that plan, such as **Upgrade to Business** or **Change billing interval**.

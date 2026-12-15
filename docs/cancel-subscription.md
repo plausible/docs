@@ -7,10 +7,10 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Log in to your Plausible account. In the top right menu, click your account name and open the settings.
 
-Go to the **Subscription** section and click **Cancel plan**.
+Under **Team** in the settings menu, go to the **Subscription** section and click **Cancel plan**.
 
 <div class="browser screenshot-padded">
-<img alt="Plausible Subscription settings with the Cancel plan button highlighted" src={useBaseUrl('img/plausible-subscription-cancel-plan.webp')} width="1144" height="760" loading="lazy" decoding="async" />
+<img alt="Plausible Subscription settings with the Cancel plan button highlighted" src={useBaseUrl('img/plausible-subscription-cancel-plan-button.webp')} width="1112" height="879" loading="lazy" decoding="async" />
 </div>
 
 ## What happens after you cancel
