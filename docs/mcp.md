@@ -120,7 +120,7 @@ Conversion questions require the relevant [goals](goal-conversions.md) to be con
 | Starter and Growth | 300 |
 | Business | 600 |
 
-This is a shared, team-wide budget for API requests and MCP tool calls. All API keys and MCP connections for the team use the same allowance. Creating another key or connection does not increase it.
+This is a shared, team-wide budget for API requests and MCP tool calls. All API keys and MCP connections for the team use the same allowance. Creating another key or connection does not increase it. The allowance counts the requests made in the current clock hour (UTC) and starts again at the top of each hour, so it isn't a rolling 60-minute window. The **API and MCP usage** tile in the **Subscription** section of your settings shows how many requests your team has made this hour.
 
 One question can require several MCP tool calls, so the allowance counts requests rather than questions. Anything else that uses the team's API keys draws on the same allowance, including [Data Studio](looker-studio.md) reports. A report set to refresh in real time can use up the requests your assistant needs.
 

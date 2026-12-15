@@ -24,7 +24,7 @@ Do this on all the pages where you want to track the custom query parameters.
 
 ## 2. Trigger the pageview event with a custom `url` attribute
 
-Once you've disabled `autoCapturePageviews` extension, the `pageview` event won't be sent automatically. This means that the stats won't be tracked anymore by default. You'll have to trigger the events to be counted manually.
+Once `autoCapturePageviews` is set to `false`, the `pageview` event won't be sent automatically. This means that the stats won't be tracked anymore by default. You'll have to trigger the events to be counted manually.
 
 Now you can create another script in which you will trigger your pageview event. This is where you can also define a custom location and
 make the query part of the URL look like a standard subfolder. To do so, add the following snippet:

@@ -26,7 +26,7 @@ All plans start at the same pageview tiers. The difference is features and team 
 - **Business**: need funnels, user journeys, revenue tracking, custom properties, a [consolidated view](consolidated-views.md) of several sites, Stats API or Data Studio (build custom dashboards and blend Plausible data with other sources like ad spend or CRM data)
 - **Enterprise**: large scale, SSO, Sites API, managed proxy or raw data exports. See the [enterprise page](https://plausible.io/enterprise-web-analytics) or [contact us](https://plausible.io/contact) to discuss
 
-[AI integration (MCP)](mcp.md) is included on all plans. Starter and Growth include 300 requests per hour and Business includes 600. API requests and MCP tool calls share this team-wide allowance across all keys and connections. See [request limits](mcp.md#request-limits).
+[AI integration (MCP)](mcp.md) is included on all plans. Starter and Growth include 300 requests per hour and Business includes 600. API requests and MCP tool calls share this team-wide allowance across all keys and connections. The **API and MCP usage** tile in the **Subscription** section of your settings shows how many requests your team has made this hour. See [request limits](mcp.md#request-limits).
 
 Compare full features and pricing on [our website](https://plausible.io/#pricing) or in the **Subscription** section of your settings. Save 2 months by choosing yearly billing.
 
@@ -35,6 +35,28 @@ All plans include a 30-day free trial, no credit card required. During the trial
 Not sure which plan fits? When you [choose a plan](https://plausible.io/billing/choose-plan) in your account, the page shows your billable pageviews over the last 30 days, selects the pageview tier that covers them and marks the plan that fits your usage and the features you've been using as **Recommended**. On a trial, it's worth checking near the end, once it covers a full month of your traffic.
 
 Our 15% discount is available only to nonprofits, educational institutions and open-source projects. It applies to Business plans with annual billing only. See [nonprofit and education pricing](nonprofit-and-education-pricing.md) for eligibility and how to apply.
+
+## Need more than 10 sites?
+
+Business includes up to 10 sites. For more, we add extra sites to your Business plan in blocks. You keep the same pageview tier and every Business feature:
+
+| Sites | Added to your Business price | On yearly billing |
+|---|---|---|
+| Up to 500 | $50/month | $500/year |
+| Up to 1,000 | $100/month | $1,000/year |
+| Up to 2,000 | $200/month | $2,000/year |
+
+Larger blocks continue in steps of 1,000 sites. That's 10 cents a month per site once a block is full. For example, Business with 10k monthly pageviews and up to 500 sites is $69 a month instead of $19. Your pageview tier and all Business features stay the same, and you can add sites as you go up to your block's limit, with no plan change each time.
+
+To get it, [contact us](https://plausible.io/contact) with the number of sites you need and your monthly pageviews. We set up the plan in your account, and you choose it on your [billing page](https://plausible.io/billing/choose-plan) whenever you're ready. Nothing changes until you do, and if you're already subscribed, the switch is prorated against what you've paid for the current billing cycle. In your settings it's then shown as **Enterprise** (see [why](billing.md#why-does-my-subscription-say-enterprise)), with the same features as Business.
+
+## Need more than 10 team members?
+
+Business includes up to 10 team members. Each extra person is $15 a month ($150 a year on yearly billing), and you pay only for the people you add. For example, Business with 10k monthly pageviews and 12 team members is $49 a month instead of $19.
+
+[Contact us](https://plausible.io/contact) with the number of people who need to log in. We set it up the same way as extra sites: the plan appears on your billing page for you to choose, the switch is prorated, and all Business features stay the same.
+
+If some people only need to see the stats, a [shared link](shared-links.md) gives them read-only access without counting toward your limit.
 
 ## Enterprise-only features
 
@@ -48,8 +70,6 @@ Enterprise includes everything in Business plus additional features and higher l
 Limits that can be increased on Enterprise beyond standard plan tiers:
 
 - Monthly pageview volume
-- Number of sites
-- Number of team members
 - API rate limits
 
 Enterprise plans are not self-serve like Growth or Business. [Contact us](https://plausible.io/contact) with your requirements and we will set up a custom plan tailored to your needs. You do not need to take every Enterprise feature. If you only need higher limits, we can set those up without the rest.
@@ -68,8 +88,8 @@ Team member limits are calculated separately from traffic. Full team members, si
 
 Check your current usage in the **Subscription** section of your settings and pick a tier that matches.
 
-<div class="browser">
-    <img alt="Plausible subscription" src={useBaseUrl('img/v2/account-settings-subscription.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Subscription settings showing the Pageview usage, Site and team usage and API and MCP usage tiles" src={useBaseUrl('img/plausible-subscription-settings.webp')} width="1112" height="879" loading="lazy" decoding="async" />
 </div>
 
 ## Traffic spikes and overages

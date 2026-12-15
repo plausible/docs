@@ -97,7 +97,7 @@ See [track custom events](npm-package.md#track-custom-events) for everything the
 
 ## Option 2: Add the script tag
 
-If you prefer the script tag, add your snippet to the `<head>` of your root layout. You can copy your snippet from the **Site Installation** area of the **General** section in your [site settings](website-settings.md). With the script tag, optional measurements are controlled in your site settings.
+If you prefer the script tag, add your snippet to the `<head>` of your root layout. To copy your snippet, open the **General** section of your [site settings](website-settings.md) and click **Review** next to **Site installation** in the **Tracking** area. With the script tag, optional measurements are controlled in your site settings.
 
 ```tsx title="app/layout.tsx"
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -22,8 +22,8 @@ You'll need:
 
 When you add a site, Plausible shows the installation screen. Choose the **Tag Manager** tab and copy the script ID. You'll need it in a minute.
 
-<div class="browser">
-<img alt="Tag Manager installation tab in Plausible with the site's script ID" src={useBaseUrl('img/gtm-tag-manager-installation.png')} />
+<div class="browser screenshot-padded" style={{maxWidth: '480px'}}>
+<img alt="Plausible installation screen with the Tag Manager method selected and the site's script ID" src={useBaseUrl('img/plausible-google-tag-manager-installation.webp')} width="480" height="612" loading="lazy" decoding="async" />
 </div>
 
 For a site you've already added, you'll find the same screen in your [site settings](website-settings.md) under **General** > **Site installation** > **Tag Manager**.

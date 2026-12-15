@@ -21,7 +21,7 @@ The script tag is the simplest setup and picks up changes from your Plausible si
 ## Add the script tag to your base layout
 
 * Open the layout that wraps all your pages, for example `src/layouts/Layout.astro`.
-* Paste [your Plausible snippet](plausible-script.md) inside the `<head>`. You can copy your snippet from the **Site Installation** area of the **General** section in your [site settings](website-settings.md).
+* Paste [your Plausible snippet](plausible-script.md) inside the `<head>`. To copy your snippet, open the **General** section of your [site settings](website-settings.md) and click **Review** next to **Site installation** in the **Tracking** area.
 * Add `is:inline` to both script tags. Without it, Astro processes and bundles the scripts instead of leaving them as they are.
 
 ```astro title="src/layouts/Layout.astro"

@@ -23,7 +23,7 @@ plausible.init({
 
 ## 2. Trigger the pageview event
 
-Once you've added the manual extension, the `pageview` event won't be sent automatically anymore: you'll have to trigger it manually.
+Once `autoCapturePageviews` is set to `false`, the `pageview` event won't be sent automatically anymore: you'll have to trigger it manually.
 
 To trigger your pageview event, call the following javascript function:
 
@@ -99,7 +99,7 @@ plausible.init({
 
 _Et voilà!_ From now on, your pageviews will automatically appear as coming from the canonical URL (`https://yourdomain.com/products/banana-leather-shoe` for the product we used in our example).
 
-Plus, if you trigger other events on the page, you can reuse the `url` variable we generated to keep your data consistent!
+`transformRequest` runs for every event, so any other events you trigger on the page use the canonical URL too.
 
 ### Merging pages with and without a trailing slash
 

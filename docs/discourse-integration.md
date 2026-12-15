@@ -8,7 +8,7 @@ description: "Add Plausible Analytics to Discourse via a theme component. Uses h
 import CtaBox from '@site/src/components/CtaBox';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
-You can add Plausible Analytics tracking code to your Discourse community by adding a component. Since Discourse uses hash-based routing for the post threads, you should to use [our special hash-based script](hash-based-routing.md) on Discourse forums. You may also want to add some of the other options like file-downloads.
+You can add Plausible Analytics tracking code to your Discourse community by adding a component. Since Discourse uses hash-based routing for the post threads, you should turn on [hash-based routing](hash-based-routing.md) in your snippet on Discourse forums. You may also want to turn on other optional measurements, such as file downloads, in your site settings.
 
 <CtaBox
   headline="Add privacy-first analytics to your Discourse forum"
@@ -18,7 +18,7 @@ You can add Plausible Analytics tracking code to your Discourse community by add
 
 ## Step 1: Get your Plausible snippet
 
-We display your snippet during the process of adding a new site to your account. You can also see the snippet within the **Site Installation** area of the **General** section in your [site settings](website-settings.md).
+We display your snippet during the process of adding a new site to your account. You can also find it in your [site settings](website-settings.md): in the **General** section, click **Review** next to **Site installation** in the **Tracking** area.
 
 ## Step 2: Install snippet in Discourse
 

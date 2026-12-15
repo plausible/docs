@@ -20,7 +20,7 @@ The script tag is the simplest setup and picks up changes from your Plausible si
 
 ## Framework mode
 
-Add your snippet to the `<head>` in the `Layout` export of `app/root.tsx`. You can copy your snippet from the **Site Installation** area of the **General** section in your [site settings](website-settings.md).
+Add your snippet to the `<head>` in the `Layout` export of `app/root.tsx`. To copy your snippet, open the **General** section of your [site settings](website-settings.md) and click **Review** next to **Site installation** in the **Tracking** area.
 
 ```tsx title="app/root.tsx"
 import { Links, Meta, Scripts, ScrollRestoration } from 'react-router'

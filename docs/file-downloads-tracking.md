@@ -5,8 +5,8 @@ description: "See which files visitors download and from which pages. Plausible 
 
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
-<div class="browser">
-<img alt="Track file downloads" src={useBaseUrl('img/track-file-downloads.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible dashboard filtered to the File Download goal, with the File downloads tab listing downloaded file URLs" src={useBaseUrl('img/plausible-file-downloads-dashboard.webp')} width="1104" height="498" loading="lazy" decoding="async" />
 </div>
 
 :::note
@@ -26,8 +26,8 @@ File downloads tracking is essential for many site owners and Plausible helps yo
 
 By default, **File downloads** is enabled when adding a new site to your Plausible account. You can enable or disable it by going to the **General** section of your [site settings](website-settings.md). In the **Tracking** area, use the **File downloads** toggle under **Default tracking**. Your changes take effect automatically without needing to update the snippet on your site.
 
-<div class="browser">
-<img alt="Enable file download tracking in Plausible site settings" src={useBaseUrl('img/v2/enable-file-download-tracking.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible site settings with File downloads switched on under Default tracking" src={useBaseUrl('img/plausible-file-downloads-setting.webp')} width="1104" height="711" loading="lazy" decoding="async" />
 </div>
 
 After you enable file downloads tracking on your site, all the file downloads will start being tracked and will be displayed in the **Goals** tab of your Plausible Analytics dashboard. You'll see the **File Download** goal as soon as the first file download has been tracked.

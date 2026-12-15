@@ -34,7 +34,7 @@ Shopify has switched off Additional scripts and checkout.liquid customizations o
 <img alt="Add Plausible to Shopify" src={useBaseUrl('img/add-custom-code-to-shopify.png')} />
 </div>
 
-* In the **Layout** folder, open **theme.liquid** and paste [your Plausible snippet](plausible-script.md) just before the closing `</head>` tag. Your snippet is in the **Site Installation** area of the **General** section in your [site settings](website-settings.md).
+* In the **Layout** folder, open **theme.liquid** and paste [your Plausible snippet](plausible-script.md) just before the closing `</head>` tag. To find your snippet, open the **General** section of your [site settings](website-settings.md) and click **Review** next to **Site installation** in the **Tracking** area.
 * Click **Save**.
 
 ## Add a Plausible custom pixel for checkout and shopping events
@@ -67,7 +67,7 @@ Paste the **Setup block** first. Everything after it is optional: copy the block
 
 ### Setup block [Required]
 
-Replace `https://plausible.io/js/pa-XXXXX.js` with the script URL from **your** Plausible snippet (**Site Settings → General → Site Installation**). It's the same URL as in your theme snippet.
+Replace `https://plausible.io/js/pa-XXXXX.js` with the script URL from **your** Plausible snippet (**Site Settings → General → Site installation → Review**). It's the same URL as in your theme snippet.
 
 ```javascript
 // Load your Plausible script inside the pixel

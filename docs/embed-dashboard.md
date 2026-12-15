@@ -38,7 +38,7 @@ It's much more convenient than figuring out the hex code for your background col
 :::
 
 <div class="browser">
-<img alt="Generate embed code" src={useBaseUrl('img/embed-dashboard.png')} />
+<img alt="Generate embed code" src={useBaseUrl('img/embed-dashboard.webp')} />
 </div>
 
 ## 3. Paste the embed code into your website

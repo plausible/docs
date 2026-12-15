@@ -20,7 +20,7 @@ Here's how to add Plausible Analytics to your Carrd site and set up the tracking
 
 ### Get your site snippet
 
-We display your snippet during the process of adding a new site to your account. You can also see the snippet within the **Site Installation** area of the **General** section in your [site settings](website-settings.md).
+We display your snippet during the process of adding a new site to your account. You can also find it in your [site settings](website-settings.md): in the **General** section, click **Review** next to **Site installation** in the **Tracking** area.
 
 ### Go to your Carrd website editor
 

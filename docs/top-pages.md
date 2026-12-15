@@ -24,7 +24,7 @@ You can search for pages by using [the **Filter** button](filters-segments.md) o
 Do you want to group all your blog posts and analyze the traffic to the blog separately from the rest of your site? The **Page** menu within the filter button includes option for "contains". Put any specific keyword to group all of your pages that contain that keyword. The **Filter** button also allows you to segment the dashboard by grouping multiple unrelated pages at the same time. To do this, choose **Page** in the **Page** submenu, use the **is** operator, select the page paths you want to include, and click **Done**. The example below groups `/register` and `/docs/register-account`; a visitor who viewed either page is included.
 
 <div class="browser screenshot-padded">
-<img alt="Plausible dashboard grouping two pages with a Page filter, including scroll depth and time on page" src={useBaseUrl('img/v2/top-pages-filtering-multiple-filters.webp')} width="1088" height="981" loading="lazy" decoding="async" />
+<img alt="Plausible dashboard grouping two pages with a Page filter, including scroll depth and time on page" src={useBaseUrl('img/plausible-top-pages-grouped-pages.webp')} width="1104" height="994" loading="lazy" decoding="async" />
 </div>
 
 :::note
@@ -43,7 +43,7 @@ If you prefer to permanently block traffic from specific pages or sections from 
 
 * Visit the [site settings area](website-settings.md) for the dashboard in question
 * Choose **Pages** in the **Shields** entry in the left-hand menu
-* Then click on the **Add Page** button to add a new page to your block list
+* Then click on the **Add page** button to add a new page to your block list
 * You can group different pages or dynamic URLs by using asterisks. For instance, if you'd like to block all the blog traffic from being recorded you can add something like (`/blog/*`)
 
 Once added to the block list, we will start blocking traffic from that specific page within a few minutes. You can block up to 30 different pages. 

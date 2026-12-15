@@ -22,7 +22,8 @@ The right plan depends on how automated your integration is:
 | What you need | Plan |
 |---|---|
 | Embed dashboard, Stats API, Consolidated View | Trial or Business |
-| Sites API, managed proxy, more than 10 sites | Enterprise |
+| More than 10 sites, added by hand | Business with [extra sites](subscription-plans.md#need-more-than-10-sites) |
+| Sites API, managed proxy | Enterprise |
 
 Start with a [free 30-day trial](https://plausible.io/register) to explore the product and test your integration. If your product needs to create a Plausible site automatically whenever a new customer signs up, you need the Sites API and therefore an Enterprise plan. [Contact us](https://plausible.io/contact) and we can scope the right setup.
 

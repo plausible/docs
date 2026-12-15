@@ -27,7 +27,7 @@ When Cookiebot runs with automatic cookie blocking, add the `data-cookieconsent=
 
 If your visit still doesn't show up in the realtime view after that, add the same attribute to the short inline script that follows it in your snippet too. Cookiebot advises against adding it to scripts it wouldn't block, so add it there only when needed.
 
-Use the script URL from your own snippet (**Site Settings → General → Site Installation**). In Cookiebot's manual blocking mode, scripts only wait for consent when you mark them, so leave the Plausible snippet as it is. More in [Cookiebot's guide](https://support.cookiebot.com/hc/en-us/articles/360009063660).
+Use the script URL from your own snippet (**Site Settings → General → Site installation → Review**). In Cookiebot's manual blocking mode, scripts only wait for consent when you mark them, so leave the Plausible snippet as it is. More in [Cookiebot's guide](https://support.cookiebot.com/hc/en-us/articles/360009063660).
 
 ## Usercentrics
 

@@ -88,14 +88,14 @@ If you prefer to only record traffic from specific hostnames (and block all the 
 
 * Visit the [site settings area](website-settings.md) for the dashboard in question
 * Choose **Hostnames** in the **Shields** entry in the left-hand menu
-* Then click on the **Add Hostname** button to add a new hostname to your allow list
+* Then click on the **Add hostname** button to add a new hostname to your allow list
 
 You can group your hostnames when adding them to the allow list:
 
 * `*.yourdomain.com` will record all traffic on all subdomains of `yourdomain.com` but won't record traffic of `yourdomain.com` itself
 * `*yourdomain.com` will record all traffic on all subdomains of `yourdomain.com` and `yourdomain.com` traffic itself will be recorded too
    
-Once added to the allow list, we will start blocking traffic from all the **other** hostnames within a few minutes. You can add up to 30 different hostnames. 
+Once added to the allow list, we will start blocking traffic from all the **other** hostnames within a few minutes. You can add up to 10 different hostnames. 
 
 You can see the list of all the hostnames that you're allowing the traffic from at any time. Click the trash icon next to a hostname to remove it from the allow list.
 

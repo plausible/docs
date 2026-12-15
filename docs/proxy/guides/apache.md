@@ -20,7 +20,7 @@ sudo a2enmod ssl
 
 ## Step 2: Get your snippet
 
-In the **Site Installation** area of the **General** section in your [site settings](website-settings.md) you can see
+In the **General** section of your [site settings](website-settings.md), click **Review** next to **Site installation** in the **Tracking** area to see
 the snippet specific for your site. It will look similar to the following:
 
 ```html

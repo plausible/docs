@@ -31,7 +31,7 @@ Then install the plugin from your WordPress dashboard:
 
 You can also install it from the [official plugin directory](https://wordpress.org/plugins/plausible-analytics/). After activation, the plugin walks you through a Get Started guide. Every option there is also available later in the plugin settings screen, described below.
 
-The plugin tracks the pages WordPress itself serves. A standalone HTML file uploaded to your media library (`wp-content/uploads`) is served outside your theme, so it needs the snippet pasted into its own `<head>`: you'll find the snippet in the **Site Installation** area of the **General** section in your [site settings](website-settings.md).
+The plugin tracks the pages WordPress itself serves. A standalone HTML file uploaded to your media library (`wp-content/uploads`) is served outside your theme, so it needs the snippet pasted into its own `<head>`: to find the snippet, open the **General** section of your [site settings](website-settings.md) and click **Review** next to **Site installation** in the **Tracking** area.
 
 <div class="browser">
   <img alt="Activate the Plausible Analytics WordPress plugin" src={useBaseUrl('img/activate-our-wordpress-plugin.png')} />
@@ -178,6 +178,10 @@ The plugin has built-in support for [WooCommerce](https://plausible.io/blog/wooc
 
 It also records product properties (`product_name`, `product_cat`, `price`, `cart_total`, `quantity` and more) and builds a purchase funnel from product view to completed purchase, so you can see where customers drop off. No code or custom event setup is required.
 
+With **Ecommerce revenue** on, the plugin also tracks the **Customer** role (WooCommerce) or the **Subscriber** role (Easy Digital Downloads), so purchases by logged-in customers are counted.
+
+On WooCommerce, a direct add to cart link (`?add-to-cart=` in the address, for example in a newsletter or an ad) counts as Add to Cart only when the visitor comes from your own site or the link has a `utm_source`, `source` or `ref` parameter. Crawlers open these links without either, so untagged links aren't counted. Add a `utm_source` to the add to cart links you share.
+
 <div class="browser">
   <img alt="Ecommerce revenue goal in Plausible" src={useBaseUrl('img/plausible-ecommerce-revenue-goal.png')} />
 </div>
@@ -196,7 +200,7 @@ In **Exclude specific pages from being tracked**, add a comma-separated list of 
 
 ## Exclude admins and other roles
 
-By default the plugin excludes logged-in **administrator** visits so your own activity stays out of the stats. In **Track analytics for user roles**, you can also exclude editors, authors and contributors, or enable any role you do want to count. See [excluding visitors](excluding.md) for other ways to filter internal traffic.
+By default the plugin doesn't track logged-in users, so your own visits and those of your editors and other users stay out of the stats. Visitors who aren't logged in are always tracked. In **Track analytics for user roles**, enable each role you do want to count. Logged-in users without a role on the site, such as multisite super admins visiting a subsite, aren't tracked. See [excluding visitors](excluding.md) for other ways to filter internal traffic.
 
 ## Disable the toolbar menu
 
@@ -206,7 +210,7 @@ By default the plugin adds a shortcut to the WordPress toolbar so you can jump t
 
 Plausible's script is blocked far less than Google Analytics, but some blocklists block every analytics script regardless of privacy practices. The proxy serves our script as a first-party request from your own domain so you keep complete data.
 
-In the **Bypass adblockers** section, turn on **Enable proxy**. If you use a caching plugin, clear its cache afterward.
+In the **Bypass ad blockers** section, turn on **Enable proxy**. If you use a caching plugin, clear its cache afterward.
 
 <div class="browser">
   <img alt="Enable the proxy in the Plausible WordPress plugin" src={useBaseUrl('img/plausible-wordpress-plugin-proxy.png')} />
@@ -219,7 +223,7 @@ The proxy uses WordPress' API with a randomly generated endpoint under `yourdoma
 
 ### Admin visits are not showing
 
-Our WordPress plugin excludes logged-in administrator visits by default. This is intentional. If you want to track your own visits, go to the "Track analytics for user roles" section in the plugin settings and enable the Administrator role.
+Our WordPress plugin doesn't track logged-in users by default, administrators included. This is intentional. If you want to track your own visits, go to the "Track analytics for user roles" section in the plugin settings and enable your role, such as Administrator.
 
 ### Proxy not recording stats after setup {#proxy-not-recording-stats-after-setup}
 
@@ -232,9 +236,13 @@ After enabling or changing the proxy, you must clear your cache. The correct seq
 
 Skipping any step often leaves a stale script in place that the verification tool cannot confirm.
 
+### Proxy answers events with a 404
+
+The proxy only accepts events for the domain in the plugin's **Domain Name** field, sent from your own site. It answers every other request with a 404 "No route was found" error. If the **Domain Name** is an old domain, for example after moving your site to a new domain, every event is rejected and no stats are recorded. Disabling and re-enabling the proxy doesn't help here. Enter your domain exactly as it's added to your Plausible account, then [connect a new plugin token](#connect-with-a-plugin-token) created for that site.
+
 ### Stats stopped after migrating or cloning your WordPress site
 
-The proxy creates a randomly named file in `/wp-content/uploads/` and saves its full address. When you migrate or clone your site, that file path may no longer match what the plugin expects, or the address may still point to your old server. If the old server is offline, your pages can take a long time to load while browsers wait for the script. To fix this, disable the proxy, clear all caches, re-enable the proxy and clear all caches again. This forces the plugin to generate a fresh proxy file at the correct path on your new host.
+The proxy creates a randomly named file in `/wp-content/uploads/` and saves its full address. When you migrate or clone your site, that file path may no longer match what the plugin expects, or the address may still point to your old server. If the old server is offline, your pages can take a long time to load while browsers wait for the script. To fix this, disable the proxy, clear all caches, re-enable the proxy and clear all caches again. This forces the plugin to generate a fresh proxy file at the correct path on your new host. If your site also moved to a new domain, update the **Domain Name** too, as described [above](#proxy-answers-events-with-a-404).
 
 ### Proxy script is slow {#proxy-script-is-slow}
 

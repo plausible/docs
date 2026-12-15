@@ -7,8 +7,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Plausible Analytics features a realtime view that tells you what's happening on your site live at that moment.
 
-<div class="browser">
-    <img alt="Realtime dashboard" src={useBaseUrl('img/v2/realtime-dashboard.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible realtime dashboard with current visitors, the last 30 minutes graph, sources and top pages" src={useBaseUrl('img/plausible-realtime-dashboard.webp')} width="1104" height="994" loading="lazy" decoding="async" />
 </div>
 
 You can get to the realtime dashboard by clicking on the number of **current visitors** or selecting **Realtime** in the date picker in the top right. You can also view the realtime dashboard by pressing the `R` key on your keyboard.

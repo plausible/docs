@@ -55,7 +55,7 @@ If you need this backfill, include the requested start date when contacting us.
 
 Raw exports are the right choice when:
 
-- You need to load event-level analytics data into a warehouse such as BigQuery, Snowflake or Redshift and the [community connectors](data-pipelines.md) do not meet your needs
+- You need to load event-level analytics data into a warehouse such as BigQuery, Snowflake or Redshift and aggregated stats from the [Stats API](stats-api.md) do not meet your needs
 - You need individual event records for compliance, auditing or internal reporting
 - You want to run custom aggregations or attribution models that the Stats API cannot express
 - You are building internal analytics tooling that requires raw event data as input
@@ -70,7 +70,7 @@ Before requesting raw exports, check whether a simpler option covers your needs:
 | Build a custom dashboard or embed stats | [Stats API](stats-api.md) |
 | Download data for a spreadsheet | [CSV export](export-stats.md) |
 | Visualize in Google's tools | [Data Studio](looker-studio.md) |
-| Pipe aggregated stats into a warehouse | [Airbyte or Fivetran connectors](data-pipelines.md) |
+| Pipe aggregated stats into a warehouse | [Stats API](stats-api.md) |
 
 ## How to get it
 

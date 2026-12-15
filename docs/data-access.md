@@ -1,7 +1,7 @@
 ---
 title: Accessing your Plausible data
 sidebar_label: Accessing your data
-description: "Choose the right way to access your Plausible data outside the dashboard: Stats API, Events API, Sites API, CSV export, Data Studio, MCP server or data warehouse connectors."
+description: "Choose the right way to access your Plausible data outside the dashboard: Stats API, Events API, Sites API, CSV export, Data Studio or MCP server."
 ---
 
 import CtaBox from '@site/src/components/CtaBox';
@@ -26,7 +26,7 @@ Plausible gives you several ways to access your stats outside the dashboard. The
 | Embed analytics into my own product for my customers | [White-label integration guide](white-label.md) |
 | Download stats as a spreadsheet, one-off | [CSV export](#csv-export) |
 | Build a custom report in Google's visualization tool | [Data Studio](#data-studio) |
-| Pipe data into a data warehouse or BI tool | [Warehouse connectors](#data-warehouse-connectors) |
+| Pipe aggregated stats into a data warehouse or BI tool | [Stats API](#stats-api) |
 | Get event-level data for warehousing or compliance | [Scheduled raw event data exports](#scheduled-raw-event-data-exports) |
 | Query data in natural language through AI tools | [MCP server](#mcp-server) |
 | View stats from a mobile or desktop app | [Mobile and desktop apps](data-pipelines.md) |
@@ -40,7 +40,11 @@ The Stats API lets you query your analytics data programmatically via a single H
 **Use this when:**
 - You want to build a custom dashboard or embed stats in your own product
 - You need to automate reporting or pull data on a schedule
-- You want to combine Plausible data with data from other sources
+- You want to combine Plausible data with data from other sources or load it into a data warehouse
+
+If you use Airbyte, a [community-maintained connector](data-pipelines.md#airbyte-connector) does this for you.
+
+API requests and MCP tool calls share one hourly allowance per team. The **API and MCP usage** tile in the **Subscription** section of your settings shows how many requests your team has made this hour.
 
 [Stats API reference](stats-api.md)
 
@@ -83,7 +87,7 @@ You can export your stats directly from the Plausible dashboard as a ZIP of CSV 
 - You want to import data into Excel, Google Sheets or another tool
 - You do not need to query data on a schedule or programmatically
 
-The quick export is limited to 300 entries per report. For a full historical export of all your data, use the full export option in your site settings.
+The quick export has the top 300 entries of each report, and the top 100 for pages and exit pages. For a full historical export of all your data, use the full export option in your site settings.
 
 [Export your stats](export-stats.md)
 
@@ -99,18 +103,6 @@ The official Plausible connector for Google Data Studio pulls your analytics dat
 - You want to blend Plausible data with data from Google Ads, Search Console or other sources
 
 [Data Studio connector](looker-studio.md)
-
----
-
-## Data warehouse connectors
-
-If you want to pipe your Plausible data into a data warehouse or BI tool, community-maintained connectors exist for Airbyte and Fivetran. Both use the Stats API under the hood. These connectors are not built or supported by Plausible.
-
-**Use this when:**
-- You want to store Plausible data in BigQuery, Snowflake, Redshift or another warehouse
-- You are building a data pipeline that combines analytics with other business data
-
-For the full list of community connectors, apps and integrations, see [Viewing Plausible stats elsewhere](data-pipelines.md).
 
 ---
 
