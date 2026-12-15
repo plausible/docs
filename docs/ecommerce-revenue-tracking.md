@@ -97,7 +97,7 @@ Custom events and revenue goals are listed at the bottom of your dashboard and w
 </div>
 
 :::tip You can add more details to your revenue tracking by using custom properties
-This lets you track product names, coupon codes, if customers are logged in and more. [Learn more](/custom-props/introduction.md).
+This lets you track product names, coupon codes, if customers are logged in and more. Learn how to [use custom properties](/custom-props/introduction.md).
 :::
 
 ## Integrating with WooCommerce
