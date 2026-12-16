@@ -155,7 +155,7 @@ Refunds are processed by Paddle and can take a few business days to show on your
 
 If we set up a custom plan for you, for example to raise your site or team member limit, it's shown as **Enterprise** in the **Subscription** section of your settings. A Business plan with more [sites](subscription-plans.md#need-more-than-10-sites) or [team members](subscription-plans.md#need-more-than-10-team-members) shows as Enterprise too, but keeps the Business features and price plus the higher limit.
 
-It includes the limits and features we set up for you. Enterprise-only features such as SSO are included only if they were added to your plan. See [Enterprise-only features](subscription-plans.md#enterprise-only-features), and [contact us](https://plausible.io/contact) if you'd like to add them.
+It includes the limits and features we set up for you. Enterprise features such as SSO are included only if they were added to your plan. See [Enterprise features](subscription-plans.md#enterprise-features), and [contact us](https://plausible.io/contact) if you'd like to add them.
 
 ## How do I update my payment method?
 

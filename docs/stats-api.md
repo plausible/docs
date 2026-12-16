@@ -75,7 +75,7 @@ curl \
 --data '{ "site_id": "dummy.site", "metrics": ["visitors"], "date_range": "7d" }'
 ```
 
-Business plans include a shared, team-wide limit of 600 requests per hour for API requests and MCP tool calls. All API keys and MCP connections for the team use the same allowance. It counts the requests made in the current clock hour (UTC) and starts again at the top of each hour, so it isn't a rolling 60-minute window. A request over the limit gets a `429 Too Many Requests` response. The **API and MCP usage** tile in the **Subscription** section of your settings shows how many requests your team has made this hour. If you have special needs for more requests, [please contact us](https://plausible.io/contact) to request more capacity.
+Business plans include a shared, team-wide limit of 600 requests per hour for API requests and MCP tool calls. All API keys and MCP connections for the team use the same allowance. It counts the requests made in the current clock hour (UTC) and starts again at the top of each hour, so it isn't a rolling 60-minute window. A request over the limit gets a `429 Too Many Requests` response. The **API and MCP usage** tile in the **Subscription** section of your settings shows how many requests your team has made this hour. If you need more, you can add requests on Business in steps of 1,000 an hour: see [the prices](subscription-plans.md#need-more-api-requests).
 
 ## Request structure
 

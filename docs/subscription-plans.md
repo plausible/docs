@@ -58,25 +58,28 @@ Business includes up to 10 team members. Each extra person is $15 a month ($150 
 
 If some people only need to see the stats, a [shared link](shared-links.md) gives them read-only access without counting toward your limit.
 
-## Enterprise-only features
+## Need more API requests?
 
-Enterprise includes everything in Business plus additional features and higher limits. The features below are not available on any lower plan and cannot be purchased as add-ons. If you need any of them, upgrading to Enterprise is required.
+Business includes 600 requests an hour, shared by your team's API keys and MCP connections. For more, each extra 1,000 requests an hour on top of those is $100 a month ($1,000 a year on yearly billing): up to 1,600 requests an hour for $100 a month, up to 2,600 for $200, and so on. For example, Business with 10k monthly pageviews and up to 2,600 requests an hour is $219 a month instead of $19.
+
+[Contact us](https://plausible.io/contact) with roughly how many requests an hour you need. We set it up the same way as extra sites: the plan appears on your billing page for you to choose, the switch is prorated, and all Business features stay the same.
+
+## Enterprise features
+
+Enterprise includes everything in Business plus the features below. You don't need to take all of them: SSO, the Sites API and a managed proxy can each be added to a Business plan on their own. Scheduled raw event data exports come with the full Enterprise plan.
 
 - **SSO (Single Sign-On)**: log in via your existing identity provider using SAML 2.0. See [SSO documentation](sso.md).
 - **Sites API**: create and manage sites programmatically. See [Sites API documentation](sites-api.md).
 - **Managed proxy**: we handle the proxy setup and maintenance for you. See [proxy options](proxy/introduction.md).
 - **Scheduled raw event data exports**: event- and session-level data delivered daily to your S3-compatible object storage. See [raw event data exports](raw-data-export.md).
 
-Limits that can be increased on Enterprise beyond standard plan tiers:
+Enterprise can also go beyond our standard monthly pageview tiers. More sites, team members and API requests are available on Business too, as described above.
 
-- Monthly pageview volume
-- API rate limits
-
-Enterprise plans are not self-serve like Growth or Business. [Contact us](https://plausible.io/contact) with your requirements and we will set up a custom plan tailored to your needs. You do not need to take every Enterprise feature. If you only need higher limits, we can set those up without the rest.
+These plans are not self-serve like Growth or Business. [Contact us](https://plausible.io/contact) with what you need and your monthly pageviews, and we'll set up a plan for you to choose on your billing page. If you only need higher limits or one of these features, we set up just that.
 
 Larger annual plans can be paid by invoice and bank transfer as well as by card. For an overview of Enterprise features and how purchasing works, see our [enterprise page](https://plausible.io/enterprise-web-analytics). For security and privacy reviews, see our [security and compliance documentation](https://plausible.io/compliance). For vendor details, payment information and purchasing documents, see our [procurement page](https://plausible.io/procurement).
 
-Every custom plan is shown as **Enterprise** in the **Subscription** section of your settings, including plans that only raise a limit such as the number of sites or team members. The Enterprise-only features listed above are part of your plan only if they were added to it.
+Every custom plan is shown as **Enterprise** in the **Subscription** section of your settings, including plans that only raise a limit such as the number of sites or team members. The Enterprise features listed above are part of your plan only if they were added to it.
 
 ## How usage is calculated
 
