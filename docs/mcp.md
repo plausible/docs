@@ -124,7 +124,7 @@ This is a shared, team-wide budget for API requests and MCP tool calls. All API 
 
 One question can require several MCP tool calls, so the allowance counts requests rather than questions. Anything else that uses the team's API keys draws on the same allowance, including [Data Studio](looker-studio.md) reports. A report set to refresh in real time can use up the requests your assistant needs.
 
-If your team needs more requests, upgrading from Starter or Growth to Business doubles the hourly limit from 300 to 600. For more than 600 requests per hour, [contact us about an Enterprise plan](https://plausible.io/contact).
+If your team needs more requests, upgrading from Starter or Growth to Business doubles the hourly limit from 300 to 600. For more than 600 requests per hour, you can add requests on Business in steps of 1,000 an hour: see [the prices](subscription-plans.md#need-more-api-requests).
 
 ## What the connection can access
 

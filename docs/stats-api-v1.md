@@ -16,7 +16,7 @@ The API accepts GET requests with query parameters and returns standard HTTP res
 
 Each request must be authenticated with an API key using the Bearer Token method. API keys are scoped to the team selected when they are created. See [Stats API authentication](stats-api.md#authentication) for setup instructions, role restrictions and site access rules.
 
-Business plans include 600 requests per hour, shared across all API keys and MCP connections for the team. The allowance counts the requests made in the current clock hour (UTC) and starts again at the top of each hour, so it isn't a rolling 60-minute window. If you have special needs for more requests, please contact us to request more capacity.
+Business plans include 600 requests per hour, shared across all API keys and MCP connections for the team. The allowance counts the requests made in the current clock hour (UTC) and starts again at the top of each hour, so it isn't a rolling 60-minute window. If you need more, you can add requests on Business in steps of 1,000 an hour: see [the prices](subscription-plans.md#need-more-api-requests).
 
 The easiest way to explore the API is by using our Postman collection. Just define your `TOKEN` and `SITE_ID` variables, and you'll have an executable API reference ready to go.
 
