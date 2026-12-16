@@ -96,7 +96,7 @@ Pagination cursor. See [Pagination](#pagination).
 
 **limit** <Optional />
 
-Pagination limit. Defaults to 100. See [Pagination](#pagination).
+Pagination limit. Defaults to 100. The maximum is 1000. See [Pagination](#pagination).
 
 **team_id** <Optional />
 
@@ -157,7 +157,7 @@ Pagination cursor. See [Pagination](#pagination).
 
 **limit** <Optional />
 
-Pagination limit. Defaults to 100. See [Pagination](#pagination).
+Pagination limit. Defaults to 100. The maximum is 1000. See [Pagination](#pagination).
 
 <hr / >
 
@@ -418,7 +418,7 @@ Pagination cursor. See [Pagination](#pagination).
 
 **limit** <Optional />
 
-Pagination limit. Defaults to 100. See [Pagination](#pagination).
+Pagination limit. Defaults to 100. The maximum is 1000. See [Pagination](#pagination).
 
 <hr / >
 
@@ -655,7 +655,7 @@ Pagination cursor. See [Pagination](#pagination).
 
 **limit** <Optional />
 
-Pagination limit. Defaults to 100. See [Pagination](#pagination).
+Pagination limit. Defaults to 100. The maximum is 1000. See [Pagination](#pagination).
 
 <hr / >
 
@@ -761,6 +761,8 @@ After the initial request, previous and next pages can be retrieved by repeating
 curl -X GET https://plausible.io/api/v1/sites?after=AFTER_VALUE_FROM_LAST_RESPONSE \
   -H "Authorization: Bearer ${TOKEN}"
 ```
+
+The default `limit` is 100 and the maximum is 1000. If you pass a higher value, the API returns a `400 Bad Request` error.
 
 The `limit` parameter must remain the same when paginating, either by leaving it at a default value or passing the same value each time explicitly. The `null` value in `before` or `after` means there are no more previous or next pages to navigate to, respectively.
 
