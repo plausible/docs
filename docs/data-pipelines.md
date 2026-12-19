@@ -63,6 +63,10 @@ These integrations are built and maintained by third parties, not by Plausible. 
 
 [Wizible](https://xakpc.dev/apps/wizible) brings Plausible to your Windows desktop. Monitor your stats anytime, right from the Widgets panel.
 
+### Digital signage
+
+[Lumicast](https://lumicast.com/integrations/plausible): Show your Plausible visitors, top pages and top sources on the displays in your office. Lumicast is digital signage software that reads your stats with a Plausible API key; it also works with self-hosted Plausible.
+
 ---
 
 Let us know about any other connectors, apps or widgets that you've built and we will feature them in this list. Thanks for your support!
