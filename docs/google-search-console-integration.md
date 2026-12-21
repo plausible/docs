@@ -6,7 +6,7 @@ description: "See Google Search Console keyword data inside Plausible Analytics.
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CtaBox from '@site/src/components/CtaBox';
 
-In 2012, [Google stopped including](https://webmasters.googleblog.com/2012/03/upcoming-changes-in-googles-http.html) search terms in the `Referer` header when people click on a Google search. They only send Google as the referrer source instead. This means that Plausible can't automatically access search terms that lead users to your site.
+In 2012, [Google stopped including](https://developers.google.com/search/blog/2012/03/upcoming-changes-in-googles-http) search terms in the `Referer` header when people click on a Google search. They only send Google as the referrer source instead. This means that Plausible can't automatically access search terms that lead users to your site.
 
 However, you can still access your search terms by setting up your site on Google Search Console. Once you’ve done that, you can enable the Search Console integration in Plausible to get all your important search results stats under one roof.
 
