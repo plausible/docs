@@ -89,7 +89,7 @@ To count the visitors who spent a set amount of time on a page, such as five min
 
 ### Scroll Depth
 
-Measures how far visitors scroll down a webpage. It represents the percentage of a page's total height that visitors have reached on average. You can learn how we calculate it [here](http://plausible.io/docs/scroll-depth).
+Measures how far visitors scroll down a webpage. It represents the percentage of a page's total height that visitors have reached on average. You can learn how we calculate it [here](scroll-depth.md).
 
 A scroll depth of 50% means visitors reach halfway down the page on average. If a key call-to-action sits below that point, low scroll depth is a signal to either move it higher or improve the content above it.
 
@@ -209,7 +209,7 @@ Shows the last page people view on your site. Some pages naturally have high exi
 
 ## Auto-tracked features
 
-These features are available in Plausible but are not enabled by default. Each requires a short setup step.
+File downloads, outbound link clicks and form submissions are enabled by default when you add a new site. You can switch them on or off in your [site settings](script-extensions.md). Tracking 404 error pages requires a short setup step.
 
 ### 404 Error Pages
 
@@ -217,15 +217,15 @@ Automatically track the 404 error pages on your site. This helps you find broken
 
 ### File Downloads
 
-Automatically track the number of file downloads. [Follow these steps](file-downloads-tracking.md) to enable it.
+Automatically track the number of file downloads. See [how file downloads tracking works](file-downloads-tracking.md).
 
 ### Outbound Link Clicks
 
-Automatically track the number of clicks on external links. [Follow these steps](outbound-link-click-tracking.md) to enable it.
+Automatically track the number of clicks on external links. See [how outbound link tracking works](outbound-link-click-tracking.md).
 
 ### Form Submissions
 
-Automatically track form submissions on your site. All submissions are recorded under a single goal called `Form: Submission`, which you can then break down by page, referrer, location and device. [Follow these steps](form-submissions-tracking.md) to enable it.
+Automatically track form submissions on your site. All submissions are recorded under a single goal called `Form: Submission`, which you can then break down by page, referrer, location and device. See [how form submissions tracking works](form-submissions-tracking.md).
 
 ---
 

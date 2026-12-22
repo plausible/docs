@@ -9,8 +9,8 @@ Log in to your Plausible account. In the top right, next to **X trial days left*
 
 Subscribe before your dashboards and stats are deleted to keep your historical stats. Nothing is reset when you upgrade. See [what happens when your trial ends](trial.md#what-happens-when-the-trial-ends).
 
-<div class="browser">
-    <img alt="Upgrade your trial account to a paid subscription" src={useBaseUrl('img/v2/account-settings-free-trial-upgrade.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Subscription settings during a free trial with the days left, pageview usage and the Choose a plan button" src={useBaseUrl('img/plausible-free-trial-subscription.webp')} width="1112" height="677" loading="lazy" decoding="async" />
 </div>
 
 ## Choose your tier and plan
@@ -26,8 +26,8 @@ Next, choose a plan:
 
 Compare plans and pricing on [our website](https://plausible.io/#pricing). Then click **Upgrade** to continue.
 
-<div class="browser">
-    <img alt="Choose your subscription tier" src={useBaseUrl('img/v2/choose-your-subscription-tier.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible subscription tiers Starter, Growth, Business and Enterprise with a monthly pageviews slider" src={useBaseUrl('img/plausible-choose-subscription-tier.webp')} width="1272" height="726" loading="lazy" decoding="async" />
 </div>
 
 Not sure which tier or plan to pick? See [Choose the right subscription](subscription-plans.md) for details on how usage is calculated, what happens with traffic spikes and how to manage your plan over time.

@@ -21,8 +21,8 @@ Note that some VPN visits may not be recorded at all. If a VPN IP address falls 
 
 You can use the **Filter** button on the top of your dashboard to segment the traffic by multiple countries, regions or cities at the same time. This allows you to group specific geographical regions and display only that traffic.
 
-<div class="browser">
-<img alt="Countries - multiple filters" src={useBaseUrl('img/v2/countries-filtering-multiple-filters.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible dashboard filtered by Germany, France and Netherlands with the Countries report below the chart" src={useBaseUrl('img/plausible-countries-multiple-filters.webp')} width="1104" height="994" loading="lazy" decoding="async" />
 </div>
 
 ## How to block traffic from specific countries

@@ -31,7 +31,7 @@ The only permission that will be asked for is to make an external API request, w
 
 ## Insert your Plausible Stats API key
 
-After authorizing your Google account, you will be prompted to enter your Plausible Analytics Stats API key. You can create a new API key for our Stats API by going to your Plausible Analytics account, selecting the team whose sites you want to query, opening the settings and clicking on the section called **API Keys**.
+After authorizing your Google account, you will be prompted to enter your Plausible Analytics Stats API key. You can create a new API key for our Stats API by going to your Plausible Analytics account, selecting the team whose sites you want to query, opening the settings and clicking on the section called **API keys**.
 
 Click the **New API Key** button and be sure to save the result as you will only see the key once. However, you can always delete the key and create a new one if you no longer remember what it is.
 
@@ -80,7 +80,7 @@ Your goal data comes through the **Goal Name** dimension. Use the **Events** met
 Your custom properties come through two fields: **Custom Prop** (the property name, for example `url`) and **Custom Prop Value** (the values recorded for it).
 
 :::note
-To make a custom property visible in the Plausible dashboard, add it for your site under **Site Settings** > **Custom Properties**. See [how to configure custom properties](custom-props/props-dashboard.md).
+To make a custom property visible in the Plausible dashboard, add it for your site under **Site settings** > **Custom properties**. See [how to configure custom properties](custom-props/props-dashboard.md).
 :::
 
 For example, to build a table that lists each downloaded file with its number of downloads (using [file downloads tracking](file-downloads-tracking.md), which records the file URL in the `url` property):

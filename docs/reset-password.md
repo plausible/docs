@@ -17,8 +17,8 @@ Here's how to change your Plausible account password:
 * If you have enabled the two-factor authentication (2FA), you'll also need to verify the password change by inserting the security code provided by your authenticator app.
 * Note that after you successfully change your password, we will automatically log out any of your active sessions on your other devices.
 
-<div class="browser">
-<img alt="Change your account password" src={useBaseUrl('img/account-settings-reset-password.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Security settings with the Password form, 2FA code field and Change password button" src={useBaseUrl('img/plausible-change-password.webp')} width="1112" height="1105" loading="lazy" decoding="async" />
 </div>
 
 ## How to reset your Plausible account password

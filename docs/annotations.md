@@ -20,8 +20,8 @@ There are two types of annotations:
 
 Annotations show up as markers along the bottom of the main traffic chart. When the date of an annotation falls within your selected time range, the marker appears on the chart. Hover over a marker to read the note attached to it.
 
-<div class="browser">
-<img alt="Annotations on the traffic chart" src={useBaseUrl('img/annotations-on-traffic-chart.png')} />
+<div class="browser screenshot-padded">
+<img alt="Annotation shown in the tooltip on the Plausible traffic chart, with a marker below the date" src={useBaseUrl('img/plausible-annotations-traffic-chart.webp')} width="1104" height="544" loading="lazy" decoding="async" />
 </div>
 
 ## Add an annotation
@@ -32,8 +32,8 @@ Hover over the date on the chart where you want to place the annotation. Right-c
 
 Hover over the date on the chart where an annotation exists. Right-click to pin the notes for that date, then click the pencil icon next to the note. Edit the note and save it, or click **Delete note** to remove the annotation entirely. You can always edit or delete your personal annotations. Only team members with editor access or above can add, edit or delete site annotations.
 
-<div class="browser">
-<img alt="Edit or delete an annotation" src={useBaseUrl('img/edit-delete-annotation.png')} />
+<div class="browser screenshot-padded">
+<img alt="Pinned tooltip on the Plausible traffic chart with a pencil icon to edit or delete the note" src={useBaseUrl('img/plausible-annotations-edit-note.webp')} width="1104" height="492" loading="lazy" decoding="async" />
 </div>
 
 ## Limits

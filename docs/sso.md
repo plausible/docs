@@ -22,8 +22,8 @@ User accounts are provisioned just-in-time. As long as the IdP session is active
 
 Once SSO is configured and your users have valid identities with your chosen identity provider, they can log in using a dedicated SSO login form.
 
-<div class="browser">
-<img alt="Plausible Single Sign-On login form with an email field and Sign In button" src={useBaseUrl('img/sso-login-form.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Single Sign-On login form with an email field and Sign in button" src={useBaseUrl('img/plausible-sso-login-form.webp')} width="1100" height="680" loading="lazy" decoding="async" />
 </div>
 
 After entering the email, they are redirected to identity provider's portal. The provider validates their identity if they haven't logged in there yet or uses an already validated identity from an existing session. The identity information (email, name) is then securely sent back to Plausible. At that point, their account is automatically created in Plausible. No manual setup needed.
@@ -148,8 +148,8 @@ Step-by-step instructions for commonly used identity providers:
 
 From that point on, SSO should be fully functional and it should be possible to log in using an identity email configured at identity provider.
 
-<div class="browser">
-<img alt="Plausible email-and-password login form with a separate Sign in here link for Single Sign-On accounts" src={useBaseUrl('img/sso-standard-login.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible email-and-password login form with a separate Continue with SSO link for Single Sign-On accounts" src={useBaseUrl('img/plausible-login-continue-with-sso.webp')} width="1100" height="680" loading="lazy" decoding="async" />
 </div>
 
 ### Enabling SSO Enforcement

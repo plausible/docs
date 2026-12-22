@@ -34,7 +34,7 @@ API keys are scoped to one team. The team selected in the top-right menu when yo
 To create a Stats API key:
 
 1. Log in to your Plausible account and select the team whose sites you want to query.
-2. Click your account name, open the settings and go to **API Keys**.
+2. Click your account name, open the settings and go to **API keys**.
 3. Click **New API Key**, choose **Stats API** and save the key because it will only be shown once.
 4. Click **Create API Key** to confirm its creation.
 

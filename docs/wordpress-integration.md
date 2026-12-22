@@ -182,8 +182,8 @@ With **Ecommerce revenue** on, the plugin also tracks the **Customer** role (Woo
 
 On WooCommerce, a direct add to cart link (`?add-to-cart=` in the address, for example in a newsletter or an ad) counts as Add to Cart only when the visitor comes from your own site or the link has a `utm_source`, `source` or `ref` parameter. Crawlers open these links without either, so untagged links aren't counted. Add a `utm_source` to the add to cart links you share.
 
-<div class="browser">
-  <img alt="Ecommerce revenue goal in Plausible" src={useBaseUrl('img/plausible-ecommerce-revenue-goal.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible dashboard filtered by a purchase goal with total revenue, average revenue and conversion rate" src={useBaseUrl('img/plausible-ecommerce-revenue-goal.webp')} width="1104" height="744" loading="lazy" decoding="async" />
 </div>
 
 If your store doesn't run on WooCommerce or Easy Digital Downloads, you can send revenue manually. See [ecommerce revenue tracking](ecommerce-revenue-tracking.md) for the full reference.
@@ -216,7 +216,7 @@ In the **Bypass ad blockers** section, turn on **Enable proxy**. If you use a ca
   <img alt="Enable the proxy in the Plausible WordPress plugin" src={useBaseUrl('img/plausible-wordpress-plugin-proxy.png')} />
 </div>
 
-The proxy uses WordPress' API with a randomly generated endpoint under `yourdomain.com/wp-json` and creates a randomly named file in `/wp-content/uploads/`. If stats stop after enabling the proxy or after a site migration, see [troubleshooting](#troubleshooting).
+The proxy uses WordPress' API with a randomly generated endpoint under `yourdomain.com/wp-json` and creates a randomly named file in `/wp-content/uploads/`. If you've set up a proxy elsewhere, such as a [Cloudflare Worker](proxy/guides/cloudflare.md), the plugin doesn't use it, so turn on this one instead. If stats stop after enabling the proxy or after a site migration, see [troubleshooting](#troubleshooting).
 
 ## Troubleshooting
 

@@ -27,7 +27,7 @@ We display your snippet during the process of adding a new site to your account.
 * Go to the editor of your Carrd website and add an **Embed** component.
 
 <div class="browser">
-<img alt="Add embed element to Carrd" src={useBaseUrl('img/add-embed-element-to-carrd.png')} />
+<img alt="Add embed element to Carrd" src={useBaseUrl('img/add-embed-element-to-carrd.webp')} width="1554" height="1012" loading="lazy" decoding="async" />
 </div>
 
 * In the element's settings make sure:
@@ -68,7 +68,7 @@ If you're on a higher plan, like Pro Plus, you'll be able to set these IDs yours
 To be sure of your element's ID, you can use your browser's dev tool to inspect the element.
 
 <div class="browser">
-<img alt="Confirm element ID in Carrd" src={useBaseUrl('img/confirm-element-id-carrd.png')} />
+<img alt="Confirm element ID in Carrd" src={useBaseUrl('img/confirm-element-id-carrd.webp')} width="1510" height="858" loading="lazy" decoding="async" />
 </div>
 
 ### 2. Trigger custom events with JavaScript on your site

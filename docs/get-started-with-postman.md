@@ -15,7 +15,7 @@ Postman is a simple interface that you can use for [our stats API](stats-api.md)
 3) Once you've created the collection, you should have the authorization tab open in which you can select the Bearer Token type for authorization:
 
 <div class="browser">
-<img alt="Select the Bearer Token type for authorization" src={useBaseUrl('img/how-to-get-started-with-the-stats-api-using-postman-2.png')} />
+<img alt="Select the Bearer Token type for authorization" src={useBaseUrl('img/how-to-get-started-with-the-stats-api-using-postman-2.webp')} width="1290" height="1040" loading="lazy" decoding="async" />
 </div>
 
 4) In the Token field, you should paste your Plausible Stats API key. You can obtain a Stats API key in the **API keys** section of [your Plausible settings](https://plausible.io/settings/api-keys). Select the team whose sites you want to query first, because each key is scoped to one team.
@@ -23,7 +23,7 @@ Postman is a simple interface that you can use for [our stats API](stats-api.md)
 5) Once that's done, go ahead and save the collection at the top right:
 
 <div class="browser">
-<img alt="Save the collection at the top right" src={useBaseUrl('img/how-to-get-started-with-the-stats-api-using-postman-3.png')} />
+<img alt="Save the collection at the top right" src={useBaseUrl('img/how-to-get-started-with-the-stats-api-using-postman-3.webp')} width="1166" height="1030" loading="lazy" decoding="async" />
 </div>
 
 6) Then add a new request to this collection and again feel free to give it a descriptive name.
@@ -31,7 +31,7 @@ Postman is a simple interface that you can use for [our stats API](stats-api.md)
 7) Now, you can copy an example query from [our stats API documentation](stats-api.md), and paste it into the request field as follows:
 
 <div class="browser">
-<img alt="Copy an example query from our documentation, and paste it" src={useBaseUrl('img/how-to-get-started-with-the-stats-api-using-postman-5.png')} />
+<img alt="Copy an example query from our documentation, and paste it" src={useBaseUrl('img/how-to-get-started-with-the-stats-api-using-postman-5.webp')} width="1165" height="1002" loading="lazy" decoding="async" />
 </div>
 
 This will automatically read the different parameters and display them at the bottom. You can modify the parameters from the URL and in the bottom section too.
@@ -41,7 +41,7 @@ This will automatically read the different parameters and display them at the bo
 9) Now, you probably want to export this data. For that, you can either download the response as a .json file (Save Response), or copy it to your clipboard:
 
 <div class="browser">
-<img alt="Download the response as a .json file (Save Response)" src={useBaseUrl('img/how-to-get-started-with-the-stats-api-using-postman-7.png')} />
+<img alt="Download the response as a .json file (Save Response)" src={useBaseUrl('img/how-to-get-started-with-the-stats-api-using-postman-7.webp')} width="1454" height="1274" loading="lazy" decoding="async" />
 </div>
 
 10) To convert the data into the CSV format, you should copy the response to your clipboard, and paste it into a tool like [this one](https://www.convertcsv.com/json-to-csv.htm).

@@ -6,7 +6,7 @@ description: "See Google Search Console keyword data inside Plausible Analytics.
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CtaBox from '@site/src/components/CtaBox';
 
-In 2012, [Google stopped including](https://webmasters.googleblog.com/2012/03/upcoming-changes-in-googles-http.html) search terms in the `Referer` header when people click on a Google search. They only send Google as the referrer source instead. This means that Plausible can't automatically access search terms that lead users to your site.
+In 2012, [Google stopped including](https://developers.google.com/search/blog/2012/03/upcoming-changes-in-googles-http) search terms in the `Referer` header when people click on a Google search. They only send Google as the referrer source instead. This means that Plausible can't automatically access search terms that lead users to your site.
 
 However, you can still access your search terms by setting up your site on Google Search Console. Once you’ve done that, you can enable the Search Console integration in Plausible to get all your important search results stats under one roof.
 
@@ -48,10 +48,10 @@ Follow the provided instructions depending on which verification method you’ve
 
 Open the [site settings area](website-settings.md) for your website in your Plausible account and go into the section called **Integrations**:
 
-In the **Google Search Console Integration** module, click on the **Continue with Google** button which will take you through to Google’s authentication flow to get the necessary permissions.
+In the **Google Search Console integration** module, click on the **Continue with Google** button which will take you through to Google’s authentication flow to get the necessary permissions.
 
-<div class="browser">
-    <img alt="Continue with Google" src={useBaseUrl('img/v2/continue-with-google.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Integrations settings with the Google Search Console integration and Continue with Google button" src={useBaseUrl('img/plausible-google-search-console-integration.webp')} width="1104" height="693" loading="lazy" decoding="async" />
 </div>
 
 Choose your Google account to continue with the authentication. Google will share your name, email address, language preference and profile picture with Plausible Analytics. We've set it so we get the absolutely minimum amount of information possible that Google allows us.
@@ -119,7 +119,7 @@ Open your Google Account's [connections page](https://myaccount.google.com/conne
 
 ## Remove the Google Search Console integration
 
-If you'd like to remove the Google Search Console integration, click on the **Unlink Google account** button in the **Google Search Console Integration** module within the **Integrations** section of your website settings.
+If you'd like to remove the Google Search Console integration, click on the **Unlink Google account** button in the **Google Search Console integration** module within the **Integrations** section of your website settings.
 
 Since Plausible doesn't store any Search Console data, disconnecting means the search query stats immediately stop appearing in your dashboard. They'll come back once you reconnect the integration.
 

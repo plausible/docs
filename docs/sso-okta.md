@@ -36,10 +36,10 @@ Before configuring Okta, you have to [initiate SSO setup in Plausible](sso#initi
 
 - Go to **Assignments** tab and give People or Groups access to Plausible
 
-  <div class="browser"><img alt="Okta assignments" src={useBaseUrl('img/sso-okta-assignments.png')} /></div>
+  <div class="browser"><img alt="Okta assignments" src={useBaseUrl('img/sso-okta-assignments.webp')} width="1529" height="977" loading="lazy" decoding="async" /></div>
 
 - Go back to **Sign On** tab and click **More details** under SAML 2.0 settings
 
-  <div class="browser"><img alt="Okta app overview" src={useBaseUrl('img/sso-okta-app-overview.png')} /></div>
+  <div class="browser"><img alt="Okta app overview" src={useBaseUrl('img/sso-okta-app-overview.webp')} width="1347" height="976" loading="lazy" decoding="async" /></div>
 
 - Keep this page open while moving on to [Finishing SAML SSO Setup in Plausible](sso#finishing-saml-sso-setup-in-plausible).

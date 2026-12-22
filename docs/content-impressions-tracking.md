@@ -69,7 +69,7 @@ The script looks for blocks when the page loads. Blocks added to the page later,
 ## 3. Add the goals and the property
 
 1. In your [site settings](website-settings.md), go to **Goals**, click **Add goal**, choose **Custom event** and add `Content: Impression`. Do the same for `Content: Click`.
-2. In the **Custom Properties** section, add `content`.
+2. In the **Custom properties** section, add `content`.
 
 ## 4. Compare clicks to impressions
 

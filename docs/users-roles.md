@@ -55,8 +55,8 @@ New sites are added to the team you're currently viewing, so switch to the new t
 
 ### Inviting team members and assigning roles
 
-<div class="browser">
-<img alt="Invite team member" src={useBaseUrl('img/invite-team-member.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible team setup with a team member invite and the menu of roles from Owner to Viewer" src={useBaseUrl('img/plausible-team-invite-member-role.webp')} width="1100" height="680" loading="lazy" decoding="async" />
 </div>
 
 * In the top right menu, click on your account name, make sure you have chosen the team you'd like to manage and then click on the **Team settings**
@@ -94,8 +94,8 @@ API keys are scoped to the team selected when they are created. They do not auto
 
 Any Plausible team member can [connect an AI assistant](mcp.md), including Viewers. If you only have guest access to a site, ask the team owner to add you as a member.
 
-<div class="browser">
-<img alt="Change roles, delete team member" src={useBaseUrl('img/change-roles-remove-users.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Team settings with the role menu open for a team member and a trash icon to remove them" src={useBaseUrl('img/plausible-team-change-roles.webp')} width="1112" height="695" loading="lazy" decoding="async" />
 </div>
 
 ### Removing a team member
@@ -104,8 +104,7 @@ You can remove a team member from having access to a site at any time:
 
 * In the top right menu, click on your account name, make sure you have chosen the team you'd like to manage and then click on the **Team settings**
 * You can delete existing members within the **General** option of the **Team settings**
-* Click on the current role next to the name of the person you'd like to remove
-* Click **Remove member** 
+* Click the trash icon next to the name of the person you'd like to remove and confirm
 
 That's it. The team member has now been removed from your team.
 
@@ -136,20 +135,20 @@ See [Recover access when an owner is unavailable](transfer-account-ownership.md)
 
 * In the top right menu, click on your account name, make sure you have chosen the team you'd like to delete and then click on the **Team settings**
 * To delete the team, go to the **Danger zone** option of the **Team settings**
-* Click on the **Delete team** button. Note that deleting the team deletes all dashboards and collected stats of the sites that the team owns
+* Click on the **Delete [your team name]** button. Note that deleting the team deletes all dashboards and collected stats of the sites that the team owns
 
 Note that you need to be an owner to delete a team. 
 
-<div class="browser">
-<img alt="Delete team" src={useBaseUrl('img/delete-team.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Team settings Danger zone with the Delete team section" src={useBaseUrl('img/plausible-team-delete.webp')} width="1112" height="599" loading="lazy" decoding="async" />
 </div>
 
 ## Working with external collaborators
 
 You can also invite external collaborators as guests and give them access to specific sites only. This is useful when working with consultants, freelancers and other individuals who don't need access to all your sites. Here's how to invite guests.
 
-<div class="browser">
-<img alt="Invite collabs" src={useBaseUrl('img/invite-collabs.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible site settings People section with the Invite new guest button" src={useBaseUrl('img/plausible-site-people.webp')} width="1104" height="693" loading="lazy" decoding="async" />
 </div>
 
 ### Inviting external collaborators as guests to individual sites

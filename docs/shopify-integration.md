@@ -31,7 +31,7 @@ Shopify has switched off Additional scripts and checkout.liquid customizations o
 * Click the **⋯** button next to your current theme and choose **Edit code**.
 
 <div class="browser">
-<img alt="Add Plausible to Shopify" src={useBaseUrl('img/add-custom-code-to-shopify.png')} />
+<img alt="Add Plausible to Shopify" src={useBaseUrl('img/add-custom-code-to-shopify.webp')} width="1179" height="1104" loading="lazy" decoding="async" />
 </div>
 
 * In the **Layout** folder, open **theme.liquid** and paste [your Plausible snippet](plausible-script.md) just before the closing `</head>` tag. To find your snippet, open the **General** section of your [site settings](website-settings.md) and click **Review** next to **Site installation** in the **Tracking** area.
@@ -42,7 +42,7 @@ Shopify has switched off Additional scripts and checkout.liquid customizations o
 * In your Shopify admin, go to **Settings → Customer events**.
 
 <div class="browser">
-<img alt="Shopify Settings" src={useBaseUrl('img/shopify-settings-revenue-metrics.png')} />
+<img alt="Shopify Settings" src={useBaseUrl('img/shopify-settings-revenue-metrics.webp')} width="1477" height="868" loading="lazy" decoding="async" />
 </div>
 
 * Click **Add custom pixel** and name it, e.g. **Plausible**.
@@ -292,7 +292,7 @@ To count all form submissions on your storefront, turn on [Form submissions trac
 Your form or button usually has an ID attribute. To find it, select the element (the form itself, not just its "Submit" button) and click the settings gear.
 
 <div class="browser">
-<img alt="Shopify form ID" src={useBaseUrl('img/shopify-form-id.png')} />
+<img alt="Shopify form ID" src={useBaseUrl('img/shopify-form-id.webp')} width="1395" height="1127" loading="lazy" decoding="async" />
 </div>
 
 ### 2. Trigger custom events with JavaScript on your site

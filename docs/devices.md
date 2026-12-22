@@ -11,8 +11,8 @@ You can click the expand icon in the top right to see the full list with additio
 
 You can use the **Filter** button on the top of your dashboard to segment the traffic by multiple devices at the same time. Filter button also allows you to filter out traffic from specific devices.
 
-<div class="browser">
-<img alt="Screen sizes - multiple filters" src={useBaseUrl('img/v2/devices-filtering-multiple-filters.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible dashboard filtered by mobile and tablet screen sizes on iOS and Android with the Devices report below the chart" src={useBaseUrl('img/plausible-devices-multiple-filters.webp')} width="1104" height="994" loading="lazy" decoding="async" />
 </div>
 
 ## Screen size

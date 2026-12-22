@@ -92,8 +92,8 @@ Or using the [Events API](events-api.md) directly.
 
 Custom events and revenue goals are listed at the bottom of your dashboard and will appear as soon as the first conversion has been tracked.
 
-<div class="browser">
-<img alt="Ecommerce revenue tracking goal" src={useBaseUrl('img/plausible-ecommerce-revenue-goal.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible dashboard filtered by a purchase goal with total revenue, average revenue and conversion rate" src={useBaseUrl('img/plausible-ecommerce-revenue-goal.webp')} width="1104" height="744" loading="lazy" decoding="async" />
 </div>
 
 :::tip You can add more details to your revenue tracking by using custom properties
@@ -154,7 +154,7 @@ function toPlausibleRevenue(minorAmount, currency) {
 
 ### Stripe Checkout and Payment Links
 
-1. Make Stripe send visitors back to your site. For Checkout Sessions, set `success_url`. For Payment Links, open **After payment**, choose **Don't show confirmation page** and enter your URL. If customers stay on Stripe's own confirmation page, there's nothing to track.
+1. Make Stripe send visitors back to your site. For Checkout Sessions, set `success_url`. For Payment Links, open **After the payment** when you create or edit the link, choose to redirect customers to your website and enter your URL. If customers stay on Stripe's own confirmation page, there's nothing to track.
 2. Add Stripe's `{CHECKOUT_SESSION_ID}` placeholder to that URL. Stripe replaces it with the real ID when it redirects:
    `https://example.com/thank-you?session_id={CHECKOUT_SESSION_ID}`
 3. On your server, look up the Checkout Session and add the event to the page only when money was actually charged. Subscriptions that start with a free trial are completed at €0, so send a separate `Trial started` event for those instead of a €0 purchase:

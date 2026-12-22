@@ -11,6 +11,6 @@ For instance, if you select **(GMT+01:00) Amsterdam, Berlin…** then the beginn
 
 The best practice is to set the timezone that reflects the location of your audience or if the audience is very broad and spread across the world to set the timezone of your location.
 
-<div class="browser">
-    <img alt="Change the reporting timezone in Plausible site settings" src={useBaseUrl('img/v2/reporting-timezone.png')} />
+<div class="browser screenshot-padded">
+<img alt="Change the reporting timezone in Plausible site settings" src={useBaseUrl('img/plausible-reporting-timezone.webp')} width="1104" height="788" loading="lazy" decoding="async" />
 </div>

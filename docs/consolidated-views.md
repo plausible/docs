@@ -33,6 +33,8 @@ Your consolidated view will appear automatically on [the Sites page](landing-pag
 
 The consolidated view requires no setup, configuration or ongoing maintenance. Your consolidated dashboard automatically includes the stats from all of the sites in your team.
 
+Each team has one consolidated view and it always covers all of the team's sites. To see combined stats for a group of sites only, such as the sites of one client, [filter the consolidated view by hostname](subdomain-hostname-filter.md#filtering-traffic-by-hostname). Select the hostnames of those sites, or use "contains" if their domains share a word, then [save the filter as a segment](filters-segments.md#how-to-save-a-segment) so you can open it again with a couple of clicks. You don't need a separate team for this.
+
 When you add a new site to your team, it will automatically be included in the consolidated view. When you remove a site from your team, all the data from that site including historical stats will automatically be removed from the consolidated view too.
 
 Just like a regular site, a consolidated view has its own settings. You can access the settings directly from the Sites page, or the site picker menu on the top left of the consolidated dashboard.
