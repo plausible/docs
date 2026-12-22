@@ -11,6 +11,6 @@ To delete your Plausible Analytics account, go to the **Danger zone** section, f
 
 You might instead see a message like the one shown in the screenshot below if you are the sole owner of a team. In such a case, you will need to either add another owner to your team or delete the team altogether. If you have an active subscription, you'll need to cancel it first.
 
-<div class="browser">
-<img alt="Delete your Plausible Analytics account" src={useBaseUrl('img/account-settings-delete-accoint.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible account Danger zone explaining that the sole owner of a team can't delete their account yet" src={useBaseUrl('img/plausible-delete-account.webp')} width="1112" height="599" loading="lazy" decoding="async" />
 </div>

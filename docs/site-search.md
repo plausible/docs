@@ -37,7 +37,7 @@ If you use our [NPM package](npm-package.md), pass the same `customProperties` o
 
 ## 3. Add the property in your site settings
 
-Go to your [site settings](website-settings.md), open the **Custom Properties** section and add `search_term`. You can also add it with one click once the first searches with it have come in.
+Go to your [site settings](website-settings.md), open the **Custom properties** section and add `search_term`. You can also add it with one click once the first searches with it have come in.
 
 ## 4. See what visitors search for
 

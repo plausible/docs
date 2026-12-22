@@ -27,7 +27,7 @@ In Ghost you can inject code across your entire site or on an individual post or
 Now you can go to your website and verify whether Plausible Analytics script has been added and to your Plausible Analytics account to see whether the stats are being tracked. See here [how to verify the integration](troubleshoot-integration.md).
 
 <div class="browser">
-<img alt="Ghost Portal flows" src={useBaseUrl('img/portal-ghost.png')} />
+<img alt="Ghost Portal flows" src={useBaseUrl('img/portal-ghost.webp')} width="1459" height="971" loading="lazy" decoding="async" />
 </div>
 
 The Sign In/Sign up flows are part of Ghost's [Portal](https://ghost.org/help/setting-up-portal/) app and it's an unified experience for all Ghost sites. You cannot customize these flows by adding an ID or CSS class.

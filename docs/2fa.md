@@ -16,9 +16,9 @@ To enable the 2FA on your Plausible account, you are required to insert the secu
 
 * Link your Plausible account to your authenticator app by scanning the QR code or pasting the code manually. Then click on the “**Proceed**” button.
 * Enter the verification code from your authenticator application and click on the “**Verify**” button.
-<div class="browser"><img alt="Enter verification code to enable 2FA" src={useBaseUrl('img/enter-verificaiton-code-2FA.png')} /></div>
+<div class="browser screenshot-padded" style={{maxWidth: '480px'}}><img alt="Plausible two-factor authentication (2FA) setup asking for the code from the authenticator application" src={useBaseUrl('img/plausible-2fa-verification-code.webp')} width="560" height="449" loading="lazy" decoding="async" /></div>
 * Store the recovery codes somewhere safe. You can log in to your Plausible account with a recovery code if you lose access to your authenticator application or your trusted device. Then click on the “**Finish**” button to complete the 2FA setup.
-<div class="browser"><img alt="Save 2FA recovery codes" src={useBaseUrl('img/recovery-codes-2FA.png')} /></div>
+<div class="browser screenshot-padded" style={{maxWidth: '480px'}}><img alt="Plausible 2FA recovery codes with the Print Codes, Copy to Clipboard and Finish buttons" src={useBaseUrl('img/plausible-2fa-recovery-codes.webp')} width="560" height="578" loading="lazy" decoding="async" /></div>
 
 ## Require all team members to enable 2FA
 
@@ -28,7 +28,7 @@ To improve your account security, you can require all your team members to enabl
 * In the top-right menu, click your account name, select the team you want to manage, then open **Team settings**.
 * In the **General** section of **Team settings**, you’ll find the **Enforce Two-Factor Authentication (2FA)** option.
 * Click **Enforce 2FA** to make it mandatory for all team members.
-<div class="browser"><img alt="Enforce 2FA" src={useBaseUrl('img/enforce-2fa.png')} /></div>
+<div class="browser screenshot-padded"><img alt="Plausible Team settings with the Enforce Two-Factor Authentication (2FA) section and Enforce 2FA button" src={useBaseUrl('img/plausible-2fa-enforce-team.webp')} width="1112" height="889" loading="lazy" decoding="async" /></div>
 * Confirm by clicking **Enforce 2FA** again. All members, including you, will need to set up 2FA before they can access the team sites.
 * To remove the requirement later, click **Stop enforcing 2FA** and confirm with your password.
 
@@ -39,7 +39,7 @@ Team members who don't have 2FA yet get an email asking them to set it up. The n
 Have you lost your recovery codes? You can generate new codes at any time. You can use a recovery code to log in to your Plausible account if you lose access to your authenticator app or your trusted device.
 
 * In your Plausible account settings **Security** section, find “**Two-Factor Authentication (2FA)**” and click the “**Generate new**” link.
-<div class="browser"><img alt="Generate new 2FA recovery codes" src={useBaseUrl('img/generate-new-recovery-codes-2FA.png')} /></div>
+<div class="browser screenshot-padded"><img alt="Generate new recovery codes link under Two-Factor Authentication (2FA) in the Plausible Security settings" src={useBaseUrl('img/plausible-2fa-generate-recovery-codes.webp')} width="1112" height="1327" loading="lazy" decoding="async" /></div>
 * Confirm your account password and click the “**Generate new codes**” button.
 * Store your new recovery codes somewhere safe and click the “**Finish**” button to complete the process. 
 

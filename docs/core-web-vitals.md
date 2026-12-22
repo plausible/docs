@@ -49,7 +49,7 @@ Add this below your Plausible snippet, on every page you want to measure:
 ## 2. Set up the goal and properties
 
 1. In your [site settings](website-settings.md), go to **Goals**, click **Add goal**, choose **Custom event** and enter `Core Web Vitals`.
-2. In the **Custom Properties** section, add `metric` and `rating`.
+2. In the **Custom properties** section, add `metric` and `rating`.
 
 ## 3. See how your pages score
 

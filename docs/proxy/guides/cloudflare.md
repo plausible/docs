@@ -13,6 +13,10 @@ All you need to set it up is a free Cloudflare account. Here's the step-by-step 
 Our managed proxy lets you send analytics through your own domain name as a first-party connection. All you need to do is set up a CNAME record using the instructions we'll send you and update the snippet on your site. We'll take care of everything else. [Contact us for details](https://plausible.io/contact).
 :::
 
+:::note Using our WordPress plugin?
+You don't need a Cloudflare Worker. While the plugin is active, it adds its own Plausible snippet, which loads the script from plausible.io unless you turn on [the plugin's built-in proxy](../../wordpress-integration.md#bypass-adblockers-with-the-proxy). Turn on that proxy instead of following this guide. If you prefer to use a Worker, deactivate the plugin and add the snippet from step 5 to your site yourself.
+:::
+
 Step 0: Sign up for a free Cloudflare account if you don't have an account already and add your site.
 
 ## Step 1: Create a worker
@@ -146,7 +150,7 @@ If you're hosting your site on the Cloudflare CDN, you can run the proxy as a su
 request to the `workers.dev` domain. This is completely optional but it can make your URLs look much cleaner and avoid third-party
 requests.
 
-In your Cloudflare account, click on the 'Workers & Pages' section in the sidebar. Then, click on the worker that you have just created and then choose the 'Triggers' options in the 'Settings' section of your worker. Next click on the 'Add route' button on the right-hand side of the 'Route' heading.
+In your Cloudflare account, click on the 'Workers & Pages' section in the sidebar. Then, click on the worker that you have just created and open its 'Settings'. In the 'Domains & Routes' section, click on 'Add' and choose 'Route'.
 
 Next, in the 'Route' field enter the URL prefix where you would like to host the proxy. In this example, we'll install the proxy on the `example.com` domain, and we'll use `qwerty` as the subdirectory name. You can choose any name for the subdirectory, but it's a good idea to avoid words like 'analytics' and 'tracking'.
 

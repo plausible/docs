@@ -29,8 +29,8 @@ Here's how you can import your historical stats into your Plausible dashboard by
 
 2. Go into the **Imports & exports** section, find the **Import data** panel and click on **Import from CSV** to import your CSV files.
 
-<div class="browser">
-<img alt="Import from CSV button in the Import data panel under Plausible site settings, Imports & exports" src={useBaseUrl('img/import-csv.png')} />
+<div class="browser screenshot-padded">
+<img alt="Import from CSV button in the Import data panel under Plausible site settings, Imports & exports" src={useBaseUrl('img/plausible-import-from-csv.webp')} width="1104" height="693" loading="lazy" decoding="async" />
 </div>
 
 3. Select all the CSV files that you'd like to import and click on the **Confirm import** button. When importing your stats from different analytics tools, please ensure that each CSV file follows our CSV format guidelines. The guidelines are listed at the end of this document.

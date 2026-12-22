@@ -177,19 +177,19 @@ Enter the name of the custom event you are triggering. The name must match the o
 
 When creating a custom event goal, you can optionally narrow it down using custom properties. This lets you turn a broad goal into a more specific one by matching only events with certain property values, letting you track something like “Purchase (Business – yearly)” as its own goal rather than grouping all purchases together. [Learn how to set up property-filtered goals](/custom-props/for-custom-events#create-property-filtered-goals).
 
-<div class="browser">
-<img alt="Add your custom event goal" src={useBaseUrl('img/custom-events-in-plausible-setup-modal.png')} />
+<div class="browser screenshot-padded" style={{maxWidth: '480px'}}>
+<img alt="Plausible Add goal form for a Purchase custom event narrowed down by plan and billing_cycle custom properties" src={useBaseUrl('img/plausible-goals-custom-properties.webp')} width="464" height="665" loading="lazy" decoding="async" />
 </div>
 
 Next, click on the **Add goal** button and you'll be taken back to the Goals page. When you navigate back to your Plausible dashboard, you should see the number of visitors who triggered the custom event. Custom events are listed at the bottom of your dashboard and will appear as soon as the first conversion has been tracked.
 
-If you happen to be sending events to Plausible already, you might see the following message under the **Add goal** button:
+If you've already sent custom events to Plausible that aren't set up as goals yet, you'll see the following message after you choose **Custom event**:
 
 <div class="browser">
 <img alt="Add all custom event goals in a single action" src={useBaseUrl('img/add-all-event-goals.png')} />
 </div>
 
-You can click the link to automatically add all the goals you've been sending so far. If you end up not wanting to see some of them on the dashboard, you can simply remove them from the list.
+Click **Add [number] events** to add all of them as goals in one go, or **Add manually** to set up a single goal yourself. If you end up not wanting to see some of them on the dashboard, you can simply remove them from the list.
 
 That's it. You can now check out your goal conversions on the dashboard.
 
@@ -197,8 +197,8 @@ That's it. You can now check out your goal conversions on the dashboard.
 
 To edit a custom event goal, start by locating the custom event goal you want to update in the Goals list. Click the pencil icon next to it, which will bring up the goal editing form.
 
-<div class="browser">
-<img alt="Edit goal button next to a custom event goal in the Plausible site settings Goals list" src={useBaseUrl('img/edit-goal-button.png')} />
+<div class="browser screenshot-padded">
+<img alt="Edit goal button next to each goal in the Plausible site settings Goals list" src={useBaseUrl('img/plausible-goals-edit.webp')} width="1104" height="1020" loading="lazy" decoding="async" />
 </div>
 
 From the pop up, you can select a new custom event from the dropdown menu that matches the updated custom event you want to track. You can also edit the display name. Or add custom properties to filter the goal by specific values.
@@ -269,9 +269,9 @@ Use a double dash instead of the equals sign: `plausible-event-name--Signup`. Pl
 
 ### How to verify the event is actually being sent
 
-Open your browser developer tools and go to the **Network** tab. Trigger the action you are tracking and look for a request to `plausible.io/api/event`. If you see the request, check the response headers for `x-plausible-dropped: 1`. When that header is present, the event reached Plausible but was rejected by bot filtering. The most common cause is the request coming from localhost or a staging domain not added to your Plausible account.
+Open your browser developer tools and go to the **Network** tab. Trigger the action you are tracking and look for a request to `plausible.io/api/event`. If you see the request, check the response headers for `x-plausible-dropped: 1`. When that header is present, the event reached Plausible but was not recorded. Check [your site's exclusion rules](excluding.md) and make sure the site is added to your Plausible account. If you use a VPN, try temporarily disconnecting it: some VPN IP ranges overlap with data centers and are filtered out.
 
-If you see no request at all, the CSS class name was not added correctly or the Plausible script is not loading on that page.
+If you see no request at all, the CSS class name was not added correctly or the Plausible script is not loading on that page. The script also doesn't send events from localhost by default.
 
 ### GTM events not firing
 
@@ -299,7 +299,7 @@ plausible('Signup')
 
 The first argument to this function ("Signup" in this case) is the name of your custom event (i.e. the name of your goal).
 
-The second (optional) argument to the `plausible` function is an object with that currently supports the following options:
+The second (optional) argument to the `plausible` function is an object that supports the following options:
 
 * `callback` - a function that is called for every event after it's logged, ignored or errored.
 * `props` - an object with custom properties. See examples of [custom properties for events](/custom-props/for-custom-events).

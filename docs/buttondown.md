@@ -19,8 +19,8 @@ Click the **Add goal** button and choose **Custom event**.
 
 Enter this exact name: `Subscribe`.
 
-<div class="browser">
-<img alt="Add Subscribe goal" src={useBaseUrl('img/add-a-subscribe-goal.png')} />
+<div class="browser screenshot-padded" style={{maxWidth: '480px'}}>
+<img alt="Plausible Add goal form for a custom event named Subscribe" src={useBaseUrl('img/plausible-goals-subscribe-event.webp')} width="464" height="536" loading="lazy" decoding="async" />
 </div>
 
 Next, click on the **Add goal** button, and you’ll be taken back to the Goals page. After you've completed this process, all the newsletter signups will start being tracked and will be displayed in the **Goals** tab of your Plausible Analytics dashboard. 

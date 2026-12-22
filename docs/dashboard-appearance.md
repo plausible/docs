@@ -11,6 +11,6 @@ Log in to your Plausible Analytics account and in the top right menu, click on y
 
 To change your Plausible Analytics theme, go to the **Preferences** section, find **Appearance**, choose your preferred theme and click on the **Change theme** button.
 
-<div class="browser">
-<img alt="Choose between dark or light theme" src={useBaseUrl('img/account-settings-change-theme.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Preferences with the Appearance section, Theme menu and Change theme button" src={useBaseUrl('img/plausible-appearance-theme.webp')} width="1112" height="611" loading="lazy" decoding="async" />
 </div>

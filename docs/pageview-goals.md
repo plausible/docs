@@ -59,8 +59,8 @@ Now that you're tracking pageview goals, you can:
 
 To edit a Pageview Goal, start by locating the pageview goal you want to update in the Goals list in your website's settings. Click on the button with the pencil icon next to it, which will bring up the goal editing form.
 
-<div class="browser">
-<img alt="Edit goal button" src={useBaseUrl('img/edit-goal-button.png')} />
+<div class="browser screenshot-padded">
+<img alt="Edit goal button next to each goal in the Plausible site settings Goals list" src={useBaseUrl('img/plausible-goals-edit.webp')} width="1104" height="1020" loading="lazy" decoding="async" />
 </div>
 
 The goal editing form is exactly the same as the one you see when adding a new goal. From the pop up, you can select a new page path from the dropdown menu that matches the updated page you want to track.

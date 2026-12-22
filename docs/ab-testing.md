@@ -47,7 +47,7 @@ If you use our [NPM package](npm-package.md), pass the same `customProperties` o
 
 ### 2. Add the property in your site settings
 
-Go to your [site settings](website-settings.md), open the **Custom Properties** section and add `variant`.
+Go to your [site settings](website-settings.md), open the **Custom properties** section and add `variant`.
 
 ### 3. Compare your variants
 

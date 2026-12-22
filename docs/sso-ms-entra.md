@@ -21,11 +21,11 @@ Before configuring Microsoft Entra, you have to [initiate SSO setup in Plausible
 
 - (Optional) Go to **Properties**, upload a [logo](/img/plausible_logo.png) and click **Save**
 
-  <div class="browser"><img alt="MS Entra update logo" src={useBaseUrl('img/sso-entra-update-logo.png')} /></div>
+  <div class="browser"><img alt="MS Entra update logo" src={useBaseUrl('img/sso-entra-update-logo.webp')} width="1443" height="793" loading="lazy" decoding="async" /></div>
 
 - Go to **Single sign-on** and click **SAML**
 
-  <div class="browser"><img alt="MS Entra pick SAML" src={useBaseUrl('img/sso-entra-pick-saml.png')} /></div>
+  <div class="browser"><img alt="MS Entra pick SAML" src={useBaseUrl('img/sso-entra-pick-saml.webp')} width="1472" height="914" loading="lazy" decoding="async" /></div>
 
 - Click **Edit** next to **Basic SAML Configuration**
 
@@ -33,18 +33,18 @@ Before configuring Microsoft Entra, you have to [initiate SSO setup in Plausible
 
 - Click **Add reply URL** and enter Reply URL obtained when [Initiating SSO Setup in Plausible](sso#initiating-sso-setup-in-plausible) and click **Save**.
 
-  <div class="browser"><img alt="MS Entra add Reply URL" src={useBaseUrl('img/sso-entra-add-reply-url.png')} /></div>
+  <div class="browser"><img alt="MS Entra add Reply URL" src={useBaseUrl('img/sso-entra-add-reply-url.webp')} width="1475" height="904" loading="lazy" decoding="async" /></div>
 
 - Go to **Single sign-on** and click **Edit** next to **Attributes & Claims**
 
 - Click on **emailaddress** claim, and in the form that appears, change **Name** to `email`, clear **Namespace** input, leave **Source** intact and click **Save**.
 
-  <div class="browser"><img alt="MS Entra email claim click" src={useBaseUrl('img/sso-entra-email-claim-click.png')} /></div>
+  <div class="browser"><img alt="MS Entra email claim click" src={useBaseUrl('img/sso-entra-email-claim-click.webp')} width="1494" height="907" loading="lazy" decoding="async" /></div>
 
 - Repeat the same change for `givenname`, changing **Name** to `first_name` and for `surname`, changing **Name** to `last_name`. Remember to clear **Namespace** input.
 
 - Go to **Users and groups** to give access to Plausible to relevant users
 
-  <div class="browser"><img alt="MS Entra users groups" src={useBaseUrl('img/sso-entra-users-groups.png')} /></div>
+  <div class="browser"><img alt="MS Entra users groups" src={useBaseUrl('img/sso-entra-users-groups.webp')} width="1362" height="909" loading="lazy" decoding="async" /></div>
 
 - Go back to **Single sign-on** and keep this page open while moving on to [Finishing SAML SSO Setup in Plausible](sso#finishing-saml-sso-setup-in-plausible).

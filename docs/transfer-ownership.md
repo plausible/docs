@@ -7,8 +7,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Plausible allows you to transfer ownership of a site to a different user or to a [team](users-roles.md) you're part of.
 
-<div class="browser">
-<img alt="Transfer ownership of a site to a team" src={useBaseUrl('img/site-ownership.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible site settings Danger zone with the Transfer site destinations and Send transfer request button" src={useBaseUrl('img/plausible-transfer-site.webp')} width="1104" height="707" loading="lazy" decoding="async" />
 </div>
 
 This is useful for consultants and agencies working with clients. You set up the site, add custom events, email reports, traffic spike notifications and so on. When your job is done, you transfer ownership to your client.

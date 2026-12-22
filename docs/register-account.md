@@ -11,8 +11,8 @@ You can test all the different features and use Plausible on multiple sites duri
 
 Fill in your full name and email address, choose your account password and click on the **Start my free trial** button.
 
-<div class="browser">
-    <img alt="Register for an account with Plausible Analytics" src={useBaseUrl('img/v2/register-account.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Register for an account with Plausible Analytics" src={useBaseUrl('img/plausible-register-account.webp')} width="1100" height="688" loading="lazy" decoding="async" />
 </div>
 
 ## Verify your email address
@@ -23,8 +23,8 @@ Please enter the four digit code that we sent to you through email to activate y
 
 Don't see this email in your inbox? Please check your spam folder and whether you've typed in the correct email address. [Contact us](https://plausible.io/contact) if the problem persists.
 
-<div class="browser">
-    <img alt="Activate your Plausible Analytics account" src={useBaseUrl('img/v2/activate-your-account.webp')} />
+<div class="browser screenshot-padded">
+<img alt="Activate your Plausible Analytics account" src={useBaseUrl('img/plausible-activate-account.webp')} width="1100" height="680" loading="lazy" decoding="async" />
 </div>
 
 Once verified, your 30-day trial starts immediately. [Register your account →](https://plausible.io/register)

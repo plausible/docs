@@ -7,11 +7,13 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Log in to your Plausible Analytics account and in the top right menu, click on your account name and choose **Account settings** to enter your account settings.
 
-<div class="browser">
-<img alt="Access your account's settings" src={useBaseUrl('img/account-settings-change-email.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Security settings with the Email address form and Change email button" src={useBaseUrl('img/plausible-change-email.webp')} width="1112" height="549" loading="lazy" decoding="async" />
 </div>
 
-To change your account email address, go into the **Security** section. Find the **Email address** area, provide your current password and new email, and click on the **Change email** button. You will be then requested to provide a verification code which will be sent to your new email address.
+To change your account email address, go into the **Security** section. Find the **Email address** area, provide your current password and new email, and click on the **Change email** button. We'll send a verification code to your new email address.
+
+Enter the code in the same **Email address** area and click **Confirm**. Until you do, your account keeps its current email address and you continue to log in with it. If the code doesn't arrive, you can click **Resend code** or cancel the change there.
 
 Note that our system has two email addresses and that these may not necessarily be the same. One is for your Plausible account and the other one for your Paddle account. Paddle is our payment processor and they send the billing emails such as invoices to the email address on your Paddle account.
 

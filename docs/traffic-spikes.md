@@ -20,8 +20,8 @@ The email will include the number of current visitors, the top referral sources,
 
 All the stats are embedded directly into the email and there's no need to go to the Plausible Analytics website to view them. There are no attachments, no PDFs and no links to click on in the email either.
 
-<div class="browser">
-<img alt="Get traffic spike notifications via email" src={useBaseUrl('img/traffic-spike-notifications.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible traffic spike and traffic drop notifications with visitor thresholds and email recipients" src={useBaseUrl('img/plausible-traffic-spike-drop-notifications.webp')} width="827" height="906" loading="lazy" decoding="async" />
 </div>
 
 ## Set the unique visitor threshold for the traffic drop notifications

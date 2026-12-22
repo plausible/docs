@@ -30,7 +30,7 @@ For most websites, paste [your Plausible snippet](plausible-script.md) into the 
 
 | Platform | How it works |
 | --- | --- |
-| [Bubble.io](https://bubble.io/plugin/plausible-1676637257786x508745208583421950) | Plugin to integrate Plausible into Bubble |
+| [Beamly](https://docs.beamly.com/article/51-integrations) (formerly Podcastpage.io) | Enable the Plausible script through the "Integrations" page of your dashboard |
 | [Buttondown](buttondown.md) | Track newsletter archive visits, outbound clicks and signups |
 | [Carrd](carrd-integration.md) | Add the snippet with an Embed component |
 | [Craft CMS](https://plugins.craftcms.com/plausible) | Dashboard widgets to display analytics data from Plausible |
@@ -41,7 +41,7 @@ For most websites, paste [your Plausible snippet](plausible-script.md) into the 
 | <span id="framer" />[Framer](framer-integration.md) | Add the snippet in your project’s Custom Code settings |
 | [Ghost](ghost-integration.md) | Paste the snippet into the site header using Code Injection |
 | [Grav](https://github.com/iainsgillis/grav-plugin-plausible) | Add Plausible Analytics to your Grav CMS site and configure it from the admin panel |
-| [HubSpot](hubspot-analytics.md) | Paste the snippet into the Site header HTML field |
+| [HubSpot](hubspot-analytics.md) | Paste the snippet into the Site Header HTML section |
 | [Hugo](hugo-integration.md) | Install the community-maintained Hugo plugin or follow the manual setup |
 | [Kirby](https://github.com/rowdyrabouw/kirby3-plausible) | Frontend snippet and Kirby panel |
 | [Magento / Adobe Commerce](https://github.com/Pixel-Open/magento-plausible) | Save visited pages, access analytics in admin area, manage goals and more |
@@ -53,11 +53,10 @@ For most websites, paste [your Plausible snippet](plausible-script.md) into the 
 | [Open Journal Systems (OJS)](https://gitlab.com/ubiquitypress/ojs-plugin-site-usage) | Displays the Plausible dashboard in the editor dashboard for journal editors and managers |
 | [PayloadCMS](https://nouance.io/articles/announcing-the-dashboard-analytics-plugin) | Add charts and statistics widgets directly in your admin interface |
 | [Pika](https://pika.page/) | Add the snippet to your site using custom code on the Pro plan |
-| [Podcastpage.io](https://podcastpage.io/) | Enable the Plausible script through the "Integrations" page of your dashboard |
 | [Prestashop](https://pixel-open.org/projects/prestashop-plausible/) | Add Plausible in Prestashop |
 | [Publii](https://marketplace.getpublii.com/plugins/plausible-analytics/) | Plausible plugin for Publii |
 | [Readymag](https://help.readymag.com/hc/en-us/articles/26933451909019-Plausible) | How to add the script to your Readymag website |
-| [Sanity.io](https://www.sanity.io/plugins/plausible-iframe) | Show Plausible as an iframe inside of the Sanity dashboard |
+| [Sanity.io](https://www.sanity.io/exchange/plausible-analytics) | See your Plausible stats inside Sanity Studio |
 | <span id="shopify" />[Shopify](shopify-integration.md) | Add the snippet to your theme for storefront traffic and a custom pixel for checkout and purchase revenue |
 | [Shopware](https://store.shopware.com/en/campi10096862362m/plausible-tracking-and-ecommerce-cloud.html) | Add Plausible Analytics to Shopware 6 with custom events and ecommerce data |
 | [Squarespace](squarespace-integration.md) | Add the snippet to your site header using Code Injection |
@@ -102,7 +101,6 @@ Install our [Google Tag Manager template](google-tag-manager-integration.md) to 
 
 | Platform | How it works |
 | --- | --- |
-| [Doctave](https://docs.doctave.com/docs/integrations/plausible) | How to add Plausible to your Doctave project |
 | [Docusaurus](docusaurus-integration.md) | How to add the script to your Docusaurus site |
 | [GitBook](https://www.gitbook.com/integrations/plausible) | Track traffic in your published spaces from your Plausible dashboard |
 | [HelpDocs](https://support.helpdocs.io/article/63zwj1o9vy-connecting-plausible-analytics) | Native Plausible integration for your knowledge base |

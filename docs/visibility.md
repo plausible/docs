@@ -12,8 +12,8 @@ Your website stats are private by default. Making them public will give you acce
 
 Switch this on to make your website stats public and get access to your public stats dashboard URL. Like this:
 
-<div class="browser">
-<img alt="Make your stats public" src={useBaseUrl('img/public-visibility.png')} />
+<div class="browser screenshot-padded">
+<img alt="Plausible Visibility settings with the Public dashboard toggle switched on and the public stats link" src={useBaseUrl('img/plausible-public-dashboard-setting.webp')} width="1104" height="693" loading="lazy" decoding="async" />
 </div>
 
 ## Want to make your stats private again?
