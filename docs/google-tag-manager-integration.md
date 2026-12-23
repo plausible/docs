@@ -79,12 +79,50 @@ The initialization tag also has options for enhanced measurements. Some are tick
 
 | Option | What it does |
 | --- | --- |
+| **Query Params** | Automatically tracks selected [URL query parameters](#track-query-parameters) as custom properties |
+| **Search Queries** | Automatically tracks [what visitors search for on your site](#track-site-searches) |
 | **File Downloads** | Automatically [tracks file downloads](file-downloads-tracking.md) |
 | **Form Submissions** | Automatically [tracks form submissions](form-submissions-tracking.md) |
 | **Outbound Links** | Automatically [tracks clicks on outbound links](outbound-link-click-tracking.md) |
 | **Hash Based Routing** | Tracks page paths that use a `#` in the URL. See [hash-based routing](hash-based-routing.md) |
 | **404 Tracking** | Tracks [404 error pages](error-pages-tracking-404.md). Tick the box and enter the title of your site's 404 page |
 | **Custom Props** | Attaches [custom properties](custom-props/introduction.md) to pageviews. See [Add custom properties](#add-custom-properties) |
+
+#### Track query parameters
+
+If your URLs use query parameters to identify articles or page numbers, track those values to see which content visitors view. For example, `/blog?article=some_article&page=11` tells you more than `/blog` alone.
+
+Under **Query Params**, tick **Enable Query Param Tracking**. Click **Add Query Param** and enter a parameter name, such as `lang`. Add each parameter in a separate row, without the `?`, `=` or value.
+
+For `/pricing?lang=fr`, you’ll see `fr` under the `lang` property in your dashboard. The page still appears as `/pricing` in **Top Pages**.
+
+In Plausible, add `Query Params` as a [custom event goal](custom-event-goals.md#create-a-custom-event-goal-in-your-plausible-account) in your site settings. Add the parameter names, such as `lang`, under **Custom properties**. Then filter by the **Query Params** goal and open the **Properties** tab to see the values.
+
+#### Track site searches
+
+See what visitors search for on your site to understand what they need and spot gaps in your content.
+
+Under **Search Queries**, tick **Enable Search Query Tracking**. Click **Add Search Query Param** and enter the parameter your site uses for search terms. For `/search?q=pricing`, enter `q`.
+
+If different search pages use different parameter names, add each in a separate row. These are alternative names for the search term. If more than one configured parameter has a non-empty value in the same URL, the last matching row is used.
+
+The template sends a **Search Queries** event with two properties:
+
+* `search_query`: the search term, without trimming spaces or changing its case
+* `search_source`: the browser's referring page URL, which may be empty or shortened by the browser's referrer policy
+
+In Plausible, add `Search Queries` as a [custom event goal](custom-event-goals.md#create-a-custom-event-goal-in-your-plausible-account) in your site settings. Add `search_query` and `search_source` under **Custom properties**. Once searches have been recorded, open the **Properties** tab in your dashboard. Select `search_query` to see what visitors searched for or `search_source` to see the referring pages. 
+
+See [how to view and filter custom properties](custom-props/props-dashboard.md#2-filter-your-stats-by-custom-properties).
+
+Only track parameters and search terms that don't contain [personally identifiable information](custom-props/introduction.md#personally-identifiable-information).
+
+### Advanced Plausible Options
+
+Expand **Advanced Plausible Options** in the initialization tag to access these settings.
+
+| Option | What it does |
+| --- | --- |
 | **Capture on Localhost** | Records events on localhost |
 | **Logging** | Logs ignored events to the browser console with a warning |
 | **Auto Capture Pageviews** | Sends pageviews automatically. If you untick it, the script loads but sends no pageviews until you send them yourself with another tag, for example one with a **Page View** trigger |
