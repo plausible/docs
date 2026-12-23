@@ -60,3 +60,5 @@ The `+ window.location.search` is needed to persist source acquisition query par
 :::
 
 That's it! You're now tracking the complete URLs of the pages that include custom parameters.
+
+Using the GTM template? You can turn on query parameter tracking without writing code. See the [setup instructions](google-tag-manager-integration.md#track-query-parameters).

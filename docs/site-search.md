@@ -45,6 +45,8 @@ At the bottom of your dashboard, in the **Goals** section, open the **Properties
 
 Click a term to filter the whole dashboard by it, for example to see where the visitors who searched for it came from. More on [filtering by custom properties](custom-props/props-dashboard.md).
 
+Using the GTM template? You can turn on site search tracking without writing code. See the [setup instructions](google-tag-manager-integration.md#track-site-searches).
+
 ## If your search doesn't change the page address
 
 Some search boxes show results without loading a new page, so the term never appears in the address. In that case, send a [custom event](custom-event-goals.md) from your search code when a search is made:
