@@ -82,12 +82,16 @@ export default function Home() {
       <Head>
         <title>Fresh + Plausible</title>
         <script async src="/js/script.js"></script>
-        <script>
-          window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
-          plausible.init({
-            endpoint: "/api/event"
-          })
-        </script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+              plausible.init({
+                endpoint: "/api/event"
+              })
+            `,
+          }}
+        />
       </Head>
       <p class={tw`my-6`}>
         Welcome to `fresh`. Try update this message in the ./routes/index.tsx
